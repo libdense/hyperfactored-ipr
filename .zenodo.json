@@ -1,0 +1,37 @@
+{
+  "title": "HyperFactored-IPR: Zero-RAM Bijective Virtual Addressing, Iterative Prehistory Repositioning, and Merlin Tunnels/Funnels Across Structured Search Spaces",
+  "upload_type": "software",
+  "description": "HyperFactored-IPR is a self-contained, zero-dependency C11, CUDA (sm_86 and sm_75), freestanding WebAssembly v1, and Python framework from Aquarius Lab (https://aquariuslab.org/) and Merlin Numa (@merlin_numa), prepared for release at https://github.com/colonytech/hyperfactored-ipr. It unifies stateless multi-limb Feistel bijections and priority-weighted sampling without replacement (libsoftdeck v2, 9.12 KiB L1d; SoftWarpDataLoader up to 10^15 tokens and 1.2x10^30 pairs at 7.81B pairs/s GPU-direct VRAM), Iterative Prehistory Repositioning (asymmetric IPR v2, multi-pole causal scaffolding, O(1) surgical splicing, RG-IPR 16,384-step temporal pyramids, IPR-Proof backward theorem proving, and Shadow-Inverse v1-v3 non-invertible quotient prehistory achieving 791.74x over Z3 4.8.12), Merlin Tunnels and Funnels (including 343,205x / 23.32 ns O(changed) incremental sealing and 1-byte HWM1 binary bus), compositional Sheaf-IPR (41.84 ns 256-module N5 branching), N3a Known-Bits Abstract-IPR (0.79 ns universal 2^64 safety proofs, wrap-sound tnum_add, and RV32I abstract VM), L1d EqSat-IPR with congruence closure (1.055 us), Audit10K silicon auditing (1,000,000 loops in 45.91 ms at $0 cloud tokens), Sharded-IPR-CodeFactory (21,020 verified LOC across 256 modules in 122.75 ms, 0.742 ms edit re-verify, 0 defects), 50.49 Gevals/s RTX 3070 throughput (711.7M certified outputs/s), autonomous in-VRAM repository self-healing (10^25,000,000 states), reversible joint code-and-weights co-evolution (10^250,000,000 states), and Alpha-Omega mathematical frontier results including $35 ARM64 SBC speed proofs. Ships 24 live-verified zero-sorry Lean 4.37.1 proof modules (339 theorem/lemma declarations), cross-architecture parity checks, and the Dense-Plates technical monograph (paper/HyperFactored_IPR_Preprint_v1.0.0.pdf, 8 vector SVG plates).",
+  "creators": [
+    {
+      "name": "Aquarius Lab"
+    },
+    {
+      "name": "Numa, Merlin",
+      "affiliation": "Aquarius Lab"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "bijective addressing",
+    "weighted sampling without replacement",
+    "Iterative Prehistory Repositioning",
+    "Shadow-Inverse IPR",
+    "Sheaf-IPR",
+    "Known-Bits Abstract Interpretation",
+    "Equality Saturation",
+    "Merlin Tunnel",
+    "Merlin Funnel",
+    "reversible computing",
+    "formal verification",
+    "Lean 4",
+    "CUDA",
+    "WebAssembly",
+    "autonomous self-healing software",
+    "code and weights co-evolution"
+  ],
+  "notes": "Reproducible software archive and technical monograph by Aquarius Lab (https://aquariuslab.org/) and Merlin Numa (https://x.com/merlin_numa). Source repository: https://github.com/colonytech/hyperfactored-ipr. Run `make test && make lean && python3 -B -O scripts/verify_all.py` to reproduce CPU, Co-Processor, MCP, WebAssembly, 24 Lean 4.37.1 proof modules, and CUDA verification checks."
+}

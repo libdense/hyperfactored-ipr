@@ -1,0 +1,270 @@
+{
+  "organization": "Aquarius Lab, Merlin Numa",
+  "verifier": "hyperfactored_ipr_verify_all",
+  "verdict": "PASS",
+  "passed": 6,
+  "total": 6,
+  "checks": {
+    "01_public_release_hygiene": {
+      "pass": true,
+      "info": {
+        "leaked_hits": []
+      }
+    },
+    "02_cpu_coprocessor_mcp_examples_capsules": {
+      "pass": true,
+      "info": {
+        "test_softdeck_unit": {
+          "rc": 0,
+          "ok": true
+        },
+        "test_softdeck_cluster": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_r5_pyramid_audit": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_r7_selfheal_cpu": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_r8_coevolve_cpu": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_phase2_r9_unified": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_v3_coprocessor:audit10k": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_v3_coprocessor:abstract_prove": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_v3_coprocessor:splice_verify": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_v3_coprocessor:superopt_crystal": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_v3_f1_f5_parity": {
+          "rc": 0,
+          "ok": true
+        },
+        "hf_v3_publication_bench": {
+          "rc": 0,
+          "ok": true
+        },
+        "cap_sd_softdeck": {
+          "rc": 0,
+          "ok": true
+        },
+        "cap_hf_r7_healed": {
+          "rc": 0,
+          "ok": true
+        },
+        "cap_hf_r8_coevolve": {
+          "rc": 0,
+          "ok": true
+        },
+        "ex01_shuffle_and_warp": {
+          "rc": 0,
+          "ok": true
+        },
+        "ex02_self_healing_repo": {
+          "rc": 0,
+          "ok": true
+        },
+        "ex03_coevolve_code_weights": {
+          "rc": 0,
+          "ok": true
+        },
+        "demo_ml_dataloader.py": {
+          "rc": 0,
+          "ok": true
+        },
+        "hyperfactored_mcp.py": {
+          "rc": 0,
+          "ok": true
+        }
+      }
+    },
+    "03_zero_fma_zero_libm_hygiene": {
+      "pass": true,
+      "info": {
+        "fma_ops": 0,
+        "libm_links": 0
+      }
+    },
+    "04_wasm_0_import_parity": {
+      "pass": true,
+      "info": {
+        "module": "libsoftdeck_wasm_v1",
+        "imports": 0,
+        "sizeof_warp": 9336,
+        "wasm_parity_digest": "0x6f13c6bc918e0630"
+      }
+    },
+    "05_lean4_24_formal_spines": {
+      "pass": true,
+      "info": {
+        "HyperFactoredCoEvolveProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 4
+        },
+        "HyperFactoredCoreUnificationProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 7
+        },
+        "HyperFactoredFrontierProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 36
+        },
+        "HyperFactoredPhase2MasterProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 3
+        },
+        "HyperFactoredProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 15
+        },
+        "HyperFactoredPyramidProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 14
+        },
+        "HyperFactoredSelfHealProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 11
+        },
+        "IPRv2AsymmetricProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 7
+        },
+        "IPRv2CausalSpliceProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 6
+        },
+        "IPRv2MultiPoleProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 7
+        },
+        "IprProofKernelSoundness.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 9
+        },
+        "IprProofLemmaPyramid.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 6
+        },
+        "IprProofSpliceRepair.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 6
+        },
+        "IprProofSynthesizedTheorems.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 109
+        },
+        "RgIprHorizonCollapseProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 7
+        },
+        "RgIprIntervalSpliceProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 7
+        },
+        "RgIprScaleCompositionProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 5
+        },
+        "ShadowInverseLandauerProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 8
+        },
+        "ShadowInverseSurrogateProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 8
+        },
+        "ShadowInverseV2AmortizedAndUnifiedProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 11
+        },
+        "ShadowInverseV2SymbolicProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 9
+        },
+        "ShadowInverseV3RelationalAndConjunctionProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 16
+        },
+        "SoftDeckProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 19
+        },
+        "SoftWarpDataLoaderProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "decls": 9
+        },
+        "_summary": {
+          "modules": 24,
+          "total_decls": 339
+        }
+      }
+    },
+    "06_cuda_bare_silicon_parity": {
+      "pass": true,
+      "info": {
+        "softdeck_gpu_sm86": {
+          "pass": true,
+          "parity_64k_10_34_warp_xor": "0x545ea792c6bc2b46"
+        },
+        "swarmchamber_selfheal_r7_sm86": {
+          "pass": true,
+          "healed_parity_xor": "0xa307b238599d2a51"
+        },
+        "swarmchamber_coevolve_r8_sm86": {
+          "pass": true,
+          "r8_parity_xor": "0xa51f3695b3dfd298"
+        },
+        "swarmchamber_phase2_r9_unified_sm86": {
+          "pass": true,
+          "r9_grand_parity_xor": "0xaa163924eea5237c"
+        },
+        "hyperfactored_v3_f1_f5_sm86": {
+          "pass": true,
+          "parity_xor": "0xafed657aecc5aa31"
+        }
+      }
+    }
+  }
+}

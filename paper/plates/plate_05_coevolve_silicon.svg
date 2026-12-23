@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
+<title>Plate V. Joint Code+Weights Co-Evolution &amp; Bare-Silicon Throughput</title>
+<desc>Left: held-out Q8 MAE and 1-rectangle Pareto hypervolume for three arms. Right: RTX 3070 measured throughput across five benchmarks on a log10 axis.</desc>
+<rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
+<rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
+<rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
+<path d="M13 25L13 13M13 13L25 13" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  CO-EVOLUTION AND THROUGHPUT</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE V</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Joint Code+Weights Co-Evolution &amp; Bare-Silicon Throughput</text>
+<path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
+<path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
+<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">In this 3-way A/B, joint optimization gives the lowest held-out MAE and highest 1-rect hypervolume; GPU rates measured on RTX 3070.</text>
+<path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE V</text>
+<rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
+<path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
+<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Controlled 3-way A/B</text>
+<text x="50" y="164" font-size="12.6" fill="#1C1A16" font-weight="700" xml:space="preserve">Held-out Q8 MAE</text>
+<text x="50" y="179" font-size="11.5" fill="#645F55" font-style="italic" xml:space="preserve">log10, lower is better</text>
+<text x="312" y="164" font-size="12.6" fill="#1C1A16" font-weight="700" xml:space="preserve">Pareto hypervolume</text>
+<text x="312" y="179" font-size="11.5" fill="#645F55" font-style="italic" xml:space="preserve">higher is better</text>
+<path d="M50 186L50 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="50" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">2</tspan></text>
+<path d="M120.67 186L120.67 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="120.67" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">3</tspan></text>
+<path d="M191.33 186L191.33 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="191.33" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">4</tspan></text>
+<path d="M262 186L262 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="262" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">5</tspan></text>
+<path d="M312 186L312 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="312" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">0</text>
+<path d="M377 186L377 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="377" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">50M</text>
+<path d="M442 186L442 354" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="442" y="371" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">100M</text>
+<text x="53" y="202" font-size="12.6" fill="#1C1A16" xml:space="preserve">B1  Frozen Code</text>
+<path d="M50 209h181.26q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-181.26z" fill="#9E4238"/>
+<text x="224.76" y="223.4" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">39,847</text>
+<path d="M312 209h30.9q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-30.9z" fill="#9E4238"/>
+<text x="353.4" y="223.4" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">25.69M</text>
+<text x="53" y="257" font-size="12.6" fill="#1C1A16" xml:space="preserve">B2  Frozen Weights</text>
+<path d="M50 264h66.95q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-66.95z" fill="#7D6A3E"/>
+<text x="127.45" y="278.4" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">961</text>
+<path d="M312 264h123.42q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-123.42z" fill="#7D6A3E"/>
+<text x="428.92" y="278.4" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">96.86M</text>
+<rect x="46" y="297" width="404" height="47" fill="#2F4F45" stroke="none" stroke-width="0.8" rx="2" opacity="0.07"/>
+<text x="53" y="312" font-size="12.6" fill="#1C1A16" font-weight="700" xml:space="preserve">Joint Co-Evolution</text>
+<path d="M50 319h58.63q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-58.63z" fill="#2F4F45"/>
+<text x="119.13" y="333.4" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">733</text>
+<path d="M312 319h123.87q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-123.87z" fill="#2F4F45"/>
+<text x="429.37" y="333.4" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">97.20M</text>
+<path d="M50 186L50 354" fill="none" stroke="#292720" stroke-width="1.05"/>
+<path d="M312 186L312 354" fill="none" stroke="#292720" stroke-width="1.05"/>
+<path d="M50 386L454 386" fill="none" stroke="#AFA58E" stroke-width="0.65"/>
+<text x="112" y="413" font-size="18.2" fill="#2F4F45" text-anchor="end" font-weight="700" xml:space="preserve">54.4&#215;</text>
+<text x="120" y="412" font-size="12" fill="#292720" xml:space="preserve">B1/Joint MAE</text>
+<text x="292" y="413" font-size="18.2" fill="#2F4F45" text-anchor="end" font-weight="700" xml:space="preserve">23.7%</text>
+<text x="300" y="412" font-size="11.2" fill="#292720" xml:space="preserve">lower MAE vs B2 (+0.35% HV)</text>
+<rect x="50" y="434" width="404" height="52" fill="#EFE9D9" stroke="#2F4F45" stroke-width="1.1" rx="3"/>
+<path d="M68 460l6 7l12 -15" fill="none" stroke="#2F4F45" stroke-width="2.3"/>
+<text x="98" y="456" font-size="12.6" fill="#2F4F45" font-weight="700" xml:space="preserve">0 anchor drift (192/192 exact)</text>
+<text x="98" y="474" font-size="12.6" fill="#2F4F45" font-weight="700" xml:space="preserve">0 RevAct inv errs</text>
+<rect x="490" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
+<path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
+<text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">RTX 3070 (sm_86) throughput</text>
+<text x="911" y="136" font-size="11.6" fill="#645F55" text-anchor="end" font-style="italic" xml:space="preserve">Gevals/s, log10</text>
+<path d="M506 160L506 420" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="506" y="437" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">0</tspan></text>
+<path d="M638 160L638 420" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="638" y="437" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">1</tspan></text>
+<path d="M770 160L770 420" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="770" y="437" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">2</tspan></text>
+<path d="M902 160L902 420" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="902" y="437" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">3</tspan></text>
+<text x="509" y="176" font-size="12.6" fill="#1C1A16" font-weight="700" xml:space="preserve">Fused Pyramid Graph</text>
+<path d="M506 182h295.77q2.5 0 2.5 2.5v14.5q0 2.5 -2.5 2.5h-295.77z" fill="#2F4F45"/>
+<text x="812.27" y="196.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">181.80</text>
+<rect x="506" y="213" width="396" height="44" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
+<text x="509" y="227" font-size="12.6" fill="#1C1A16" xml:space="preserve">GPU Merlin Funnel</text>
+<path d="M506 233h237.15q2.5 0 2.5 2.5v14.5q0 2.5 -2.5 2.5h-237.15z" fill="#557A68"/>
+<text x="753.65" y="247.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">65.39</text>
+<text x="509" y="278" font-size="12.6" fill="#1C1A16" xml:space="preserve">Self-Healing (11.92 MiB)</text>
+<path d="M506 284h116.35q2.5 0 2.5 2.5v14.5q0 2.5 -2.5 2.5h-116.35z" fill="#557A68"/>
+<text x="632.85" y="298.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">7.95</text>
+<rect x="506" y="315" width="396" height="44" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
+<text x="509" y="329" font-size="12.6" fill="#1C1A16" xml:space="preserve">Joint Co-Evolve (119.2 MiB)</text>
+<path d="M506 335h90.9q2.5 0 2.5 2.5v14.5q0 2.5 -2.5 2.5h-90.9z" fill="#557A68"/>
+<text x="607.4" y="349.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">5.10</text>
+<text x="509" y="380" font-size="12.6" fill="#1C1A16" xml:space="preserve">Unified 4-Stage (receipt)</text>
+<path d="M506 386h70.61q2.5 0 2.5 2.5v14.5q0 2.5 -2.5 2.5h-70.61z" fill="#557A68"/>
+<text x="587.11" y="400.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">3.58</text>
+<path d="M506 160L506 420" fill="none" stroke="#292720" stroke-width="1.05"/>
+<rect x="506" y="448" width="396" height="42" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.7" rx="2"/>
+<text x="708" y="466" font-size="12" fill="#292720" text-anchor="middle" font-weight="600" xml:space="preserve">0 FMA  |  0 libm  |  0 sm_75 LDGSTS</text>
+<text x="708" y="483" font-size="11.6" fill="#645F55" text-anchor="middle" font-style="italic" xml:space="preserve">4-way GPU/CPU parity verified in receipts</text>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "organization": "Aquarius Lab, Merlin Numa",
+  "suite": "libsoftdeck_verification_report",
+  "verdict": "PASS",
+  "passed": 4,
+  "total": 4,
+  "checks": {
+    "01_lean4_softdeck_theorems": {
+      "pass": true,
+      "info": {
+        "rc": 0,
+        "has_sorry": false,
+        "has_native_decide": false,
+        "has_custom_axiom": false,
+        "err": ""
+      }
+    },
+    "02_zero_fma_and_sm75_zero_ldgsts": {
+      "pass": true,
+      "info": {
+        "so_fma": 0,
+        "gcc_fma": 0,
+        "clang_fma": 0,
+        "sm75_ldgsts": 0
+      }
+    },
+    "03_gpu_cpu_wasm_python_capsule_parity": {
+      "pass": true,
+      "info": {
+        "parity_4way_gpu_cpu": true,
+        "parity_wasm_cpu": true,
+        "parity_xor": "0x545ea792c6bc2b46",
+        "wasm_digest": "0x6f13c6bc918e0630",
+        "warp_1B_Gdraws_s": 0.799,
+        "demo_a_tokens": 100000000000000,
+        "capsule": "sd_softdeck inv=65536/65536 port=(0.590755,0.300701) PASS"
+      }
+    },
+    "04_peak_rss_stability": {
+      "pass": true,
+      "info": {
+        "rss_10k_kb": 14836,
+        "rss_2m_kb": 14844,
+        "ratio": 1.0005
+      }
+    }
+  }
+}

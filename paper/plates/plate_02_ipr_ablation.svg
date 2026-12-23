@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
+<title>Plate II. Iterative Prehistory Repositioning (IPR) &amp; 10^256 Entropy Collapse</title>
+<desc>Left: the IPR loop. Right: bits collapsed by six ablations on the 850.41-bit oracle; the full method collapses 809.59 bits.</desc>
+<rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
+<rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
+<rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
+<path d="M13 25L13 13M13 13L25 13" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  SEARCH</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE II</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Iterative Prehistory Repositioning (IPR) &amp; 10<tspan dy="-0.42em" font-size="72%">256</tspan><tspan dy="0.3024em"> Entropy Collapse</tspan></text>
+<path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
+<path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
+<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Forward and backward searches meet at a zero-message blackboard; a monotonic gate commits gains or unwinds bit-identically.</text>
+<path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE II</text>
+<rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
+<path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
+<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Bidirectional loop</text>
+<circle cx="128" cy="230" r="44" fill="#7D6A3E" opacity="0.09"/>
+<circle cx="128" cy="230" r="44" fill="none" stroke="#7D6A3E" stroke-width="1.5"/>
+<circle cx="128" cy="230" r="31" fill="none" stroke="#7D6A3E" stroke-width="0.85"/>
+<circle cx="128" cy="230" r="18" fill="none" stroke="#7D6A3E" stroke-width="0.85"/>
+<circle cx="128" cy="230" r="4.2" fill="#7D6A3E"/>
+<text x="128" y="161" font-size="12.8" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">Backward</text>
+<text x="128" y="177" font-size="12.8" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">prehistory ball</text>
+<text x="128" y="294" font-size="12.5" fill="#7D6A3E" text-anchor="middle" font-weight="700" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">t &lt; 0</text>
+<path d="M418 230L357.77 187A74 74 0 0 0 357.77 273Z" fill="#2B5591" opacity="0.09"/>
+<path d="M393.58 212.57A30 30 0 0 0 393.58 247.43" fill="none" stroke="#2B5591" stroke-width="0.85"/>
+<path d="M375.68 199.79A52 52 0 0 0 375.68 260.21" fill="none" stroke="#2B5591" stroke-width="0.85"/>
+<path d="M357.77 187A74 74 0 0 0 357.77 273" fill="none" stroke="#2B5591" stroke-width="1.5"/>
+<circle cx="418" cy="230" r="4.2" fill="#2B5591"/>
+<path d="M418 230L357.77 187" fill="none" stroke="#2B5591" stroke-width="0.85"/>
+<path d="M418 230L357.77 273" fill="none" stroke="#2B5591" stroke-width="0.85"/>
+<text x="378" y="161" font-size="12.8" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">Forward</text>
+<text x="378" y="177" font-size="12.8" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">frontier</text>
+<text x="378" y="294" font-size="12.5" fill="#2B5591" text-anchor="middle" font-weight="700" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">t &#8805; 0</text>
+<rect x="213" y="187" width="78" height="86" fill="#292720" stroke="#7D6A3E" stroke-width="0.9" rx="3"/>
+<text x="252" y="211" font-size="12.4" fill="#F8F4EA" text-anchor="middle" font-weight="700" xml:space="preserve">Shared</text>
+<text x="252" y="227" font-size="12.4" fill="#F8F4EA" text-anchor="middle" font-weight="700" xml:space="preserve">Blackboard</text>
+<text x="252" y="246" font-size="11.4" fill="#D4CCB7" text-anchor="middle" xml:space="preserve">+ Ribbon</text>
+<text x="252" y="262" font-size="11.4" fill="#D4CCB7" text-anchor="middle" xml:space="preserve">0 msgs</text>
+<path d="M210 230L202 233.5L202 226.5Z" fill="#7D6A3E"/>
+<path d="M176 230L184 226.5L184 233.5Z" fill="#7D6A3E"/>
+<path d="M183 230L203 230" fill="none" stroke="#7D6A3E" stroke-width="1.45"/>
+<path d="M294 230L302 226.5L302 233.5Z" fill="#2B5591"/>
+<path d="M340 230L332 233.5L332 226.5Z" fill="#2B5591"/>
+<path d="M333 230L301 230" fill="none" stroke="#2B5591" stroke-width="1.45"/>
+<path d="M252 309L248.5 301L255.5 301Z" fill="#292720"/>
+<path d="M252 276L252 302" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M252 311L352 358L252 405L152 358Z" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
+<text x="252" y="347" font-size="12.2" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">Strict monotonic</text>
+<text x="252" y="363" font-size="12.2" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">commit gate</text>
+<text x="252" y="379" font-size="10.6" fill="#645F55" text-anchor="middle" xml:space="preserve">(0 regress + Brent)</text>
+<rect x="61" y="426" width="134" height="52" fill="#EFE9D9" stroke="#2F4F45" stroke-width="1.35" rx="2.5"/>
+<text x="128" y="448" font-size="12.4" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">Commit N2 delta</text>
+<text x="128" y="466" font-size="11.2" fill="#2F4F45" text-anchor="middle" font-weight="700" xml:space="preserve">update quotas/box</text>
+<rect x="311" y="426" width="134" height="52" fill="#EFE9D9" stroke="#9E4238" stroke-width="1.35" rx="2.5"/>
+<text x="378" y="448" font-size="12.4" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">N5 XOR unwind</text>
+<text x="378" y="466" font-size="11.2" fill="#9E4238" text-anchor="middle" font-weight="700" xml:space="preserve">&#8804; 128 B (memcmp=0)</text>
+<path d="M128 423L124.5 415L131.5 415Z" fill="#2F4F45"/>
+<path d="M150 358L128 358L128 416" fill="none" stroke="#2F4F45" stroke-width="1.45"/>
+<path d="M378 423L374.5 415L381.5 415Z" fill="#9E4238"/>
+<path d="M354 358L378 358L378 416" fill="none" stroke="#9E4238" stroke-width="1.45"/>
+<text x="136" y="406" font-size="11.8" fill="#2F4F45" font-style="italic" xml:space="preserve">accept</text>
+<text x="370" y="406" font-size="11.8" fill="#9E4238" text-anchor="end" font-style="italic" xml:space="preserve">reject / regress</text>
+<path d="M252 184L248.5 176L255.5 176Z" fill="#645F55"/>
+<path d="M128 478L128 493L50 493L50 146L252 146L252 177" fill="none" stroke="#645F55" stroke-width="1"/>
+<path d="M252 146L260 142.5L260 149.5Z" fill="#645F55"/>
+<path d="M378 478L378 493L454 493L454 146L259 146" fill="none" stroke="#645F55" stroke-width="1"/>
+<text x="455" y="136" font-size="11.2" fill="#645F55" text-anchor="end" font-style="italic" xml:space="preserve">returns to shared N4 anchor</text>
+<rect x="490" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
+<path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
+<text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Six ablations, bits collapsed</text>
+<text x="911" y="136" font-size="11.6" fill="#645F55" text-anchor="end" font-style="italic" xml:space="preserve">131K evals, 32 rounds</text>
+<path d="M506 170L506 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="506" y="490" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">0</text>
+<path d="M599.13 170L599.13 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="599.13" y="490" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">200</text>
+<path d="M692.26 170L692.26 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="692.26" y="490" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">400</text>
+<path d="M785.39 170L785.39 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="785.39" y="490" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">600</text>
+<path d="M878.53 170L878.53 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="878.53" y="490" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">800</text>
+<path d="M902 166L902 474" fill="none" stroke="#292720" stroke-width="1.15" stroke-dasharray="4 3"/>
+<text x="904" y="160" font-size="11.6" fill="#292720" text-anchor="end" font-weight="600" xml:space="preserve">oracle 850.41 bits (10<tspan dy="-0.42em" font-size="72%">256</tspan><tspan dy="0.3024em">)</tspan></text>
+<text x="509" y="186" font-size="12" fill="#1C1A16" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">plus_pareto_qd_archive</text>
+<path d="M506 192h16.39q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-16.39z" fill="#7D6A3E"/>
+<text x="532.89" y="205.65" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">40.57</text>
+<text x="509" y="235.5" font-size="12" fill="#1C1A16" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">flat_random_10_256</text>
+<path d="M506 241.5h30.42q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-30.42z" fill="#7D6A3E"/>
+<text x="546.92" y="255.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">70.69  (93.66 ms)</text>
+<text x="509" y="285" font-size="12" fill="#1C1A16" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">plus_softwarp_contextual</text>
+<path d="M506 291h55.56q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-55.56z" fill="#7D6A3E"/>
+<text x="572.06" y="304.65" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">124.69</text>
+<text x="509" y="334.5" font-size="12" fill="#1C1A16" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">plus_bijective_zoom (16L)</text>
+<path d="M506 340.5h68.42q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-68.42z" fill="#9E4238"/>
+<text x="584.92" y="354.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">152.29</text>
+<path d="M634.92 349.5L658.92 349.5" fill="none" stroke="#9E4238" stroke-width="1.15"/>
+<rect x="658.92" y="336.5" width="178" height="26" fill="#EFE9D9" stroke="#9E4238" stroke-width="1.05" rx="2"/>
+<text x="747.92" y="353.7" font-size="12.4" fill="#9E4238" text-anchor="middle" font-weight="700" xml:space="preserve">2<tspan dy="-0.42em" font-size="72%">&#8722;32</tspan><tspan dy="0.3024em"> joint-zoom cliff</tspan></text>
+<text x="509" y="384" font-size="12" fill="#1C1A16" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">plus_homotopy_continuation</text>
+<path d="M506 390h92.45q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-92.45z" fill="#7D6A3E"/>
+<text x="608.95" y="403.65" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">203.91</text>
+<rect x="501" y="418.5" width="406" height="44" fill="#2F4F45" stroke="none" stroke-width="0.8" rx="2" opacity="0.08"/>
+<text x="509" y="433.5" font-size="12" fill="#1C1A16" font-weight="700" font-family="'Noto Sans Mono','Liberation Mono','DejaVu Sans Mono',monospace" xml:space="preserve">full_hyperfactored_ipr</text>
+<path d="M506 439.5h374.49q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-374.49z" fill="#2F4F45"/>
+<text x="873.99" y="453.15" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">809.59 bits (95.2% log-vol)</text>
+<text x="896" y="433.5" font-size="11.4" fill="#2F4F45" text-anchor="end" font-weight="700" xml:space="preserve">48.41 ms &#183; 0 dups &#183; 0 inv errs</text>
+<path d="M506 170L506 474" fill="none" stroke="#292720" stroke-width="1.05"/>
+</svg>

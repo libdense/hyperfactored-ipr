@@ -1,0 +1,15 @@
+{
+  "capsule": "hf_r7_healed",
+  "organization": "Aquarius Lab — Merlin Numa",
+  "subsystem": "hyperfactored-selfheal",
+  "tier": "Tier 2B-2C (10^25,000,000, 12.5 MiB N4 Repo)",
+  "prefix": "hfr7",
+  "exports": ["hfr7_selfcheck", "hfr7_port", "hfr7_hwm1_verify"],
+  "invariants": {
+    "zero_libm": true,
+    "zero_lut": true,
+    "zero_hot_div64": true,
+    "hwm1_fail_closed": true,
+    "passh_vacuum_involution": true
+  }
+}

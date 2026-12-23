@@ -1,0 +1,16 @@
+{
+  "capsule": "hf_r8_coevolve",
+  "organization": "Aquarius Lab — Merlin Numa",
+  "subsystem": "hyperfactored-coevolve",
+  "tier": "Tier 2D (10^250,000,000, 119.21 MiB N4 Slab)",
+  "prefix": "hfr8",
+  "exports": ["hfr8_selfcheck", "hfr8_port", "hfr8_hwm1_verify"],
+  "invariants": {
+    "zero_libm": true,
+    "zero_lut": true,
+    "zero_hot_div64": true,
+    "revact_exact_invertible": true,
+    "nullspace_zero_forgetting": true,
+    "hwm1_fail_closed": true
+  }
+}

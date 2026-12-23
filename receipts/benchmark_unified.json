@@ -1,0 +1,71 @@
+{
+  "organization": "Aquarius Lab, Merlin Numa",
+  "suite": "hyperfactored_unified_pipeline_verification_report",
+  "verdict": "PASS",
+  "passed": 4,
+  "total": 4,
+  "checks": {
+    "01_all_6_lean4_formal_proofs": {
+      "pass": true,
+      "info": {
+        "SoftDeckProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "err": ""
+        },
+        "HyperFactoredProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "err": ""
+        },
+        "HyperFactoredPyramidProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "err": ""
+        },
+        "HyperFactoredSelfHealProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "err": ""
+        },
+        "HyperFactoredCoEvolveProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "err": ""
+        },
+        "HyperFactoredPhase2MasterProofs.lean": {
+          "pass": true,
+          "rc": 0,
+          "err": ""
+        }
+      }
+    },
+    "02_zero_fma_zero_libm_sm75_zero_ldgsts": {
+      "pass": true,
+      "info": {
+        "fma_ops": 0,
+        "libm_links": 0,
+        "sm75_ldgsts": 0
+      }
+    },
+    "03_selfheal_and_coevolve_parity_digests": {
+      "pass": true,
+      "info": {
+        "selfheal_verdict": "PASS",
+        "coevolve_verdict": "PASS",
+        "selfheal_parity": "0xa307b238599d2a51",
+        "coevolve_parity": "0xa51f3695b3dfd298"
+      }
+    },
+    "04_unified_end_to_end_4way_parity": {
+      "pass": true,
+      "info": {
+        "parity_4way": true,
+        "unified_parity_xor": "0xaa163924eea5237c",
+        "unified_128m_evals": 128000000,
+        "throughput_Gevals_s": 3.577,
+        "t_hot_gpu_ms": 35.789
+      }
+    }
+  }
+}

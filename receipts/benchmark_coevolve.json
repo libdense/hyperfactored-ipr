@@ -1,0 +1,57 @@
+{
+  "organization": "Aquarius Lab, Merlin Numa",
+  "suite": "hyperfactored_coevolve_verification_report",
+  "verdict": "PASS",
+  "passed": 4,
+  "total": 4,
+  "checks": {
+    "01_lean4_coevolve_theorems_12_to_14": {
+      "pass": true,
+      "info": {
+        "rc": 0,
+        "has_sorry": false,
+        "has_native_decide": false,
+        "has_custom_axiom": false,
+        "err": ""
+      }
+    },
+    "02_zero_fma_zero_libm_sm75_zero_ldgsts": {
+      "pass": true,
+      "info": {
+        "gcc_fma": 0,
+        "clang_fma": 0,
+        "libm_links": 0,
+        "sm75_ldgsts": 0
+      }
+    },
+    "03_gpu_cpu_capsule_4way_parity_128m_evals": {
+      "pass": true,
+      "info": {
+        "parity_4way": true,
+        "r8_parity_xor": "0xa51f3695b3dfd298",
+        "b1_vs_b2_vs_joint_mae": [
+          39847,
+          961,
+          733
+        ],
+        "b1_vs_b2_vs_joint_hv": [
+          25689000,
+          96862500,
+          97204500
+        ],
+        "parallel_real_evals": 128000000,
+        "throughput_Gevals_s": 5.1,
+        "t_hot_gpu_ms": 25.097,
+        "capsule": "hf_r8_coevolve selfcheck=PASS port=(5632,5152) PASS"
+      }
+    },
+    "04_peak_rss_stability": {
+      "pass": true,
+      "info": {
+        "rss_10r_kb": 123672,
+        "rss_100r_kb": 123680,
+        "ratio": 1.0001
+      }
+    }
+  }
+}

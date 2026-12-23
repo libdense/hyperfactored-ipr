@@ -1,0 +1,47 @@
+{
+  "organization": "Aquarius Lab, Merlin Numa",
+  "suite": "hyperfactored_selfheal_verification_report",
+  "verdict": "PASS",
+  "passed": 4,
+  "total": 4,
+  "checks": {
+    "01_lean4_selfheal_theorems_9_to_11": {
+      "pass": true,
+      "info": {
+        "rc": 0,
+        "has_sorry": false,
+        "has_native_decide": false,
+        "has_custom_axiom": false,
+        "err": ""
+      }
+    },
+    "02_zero_fma_zero_libm_sm75_zero_ldgsts": {
+      "pass": true,
+      "info": {
+        "gcc_fma": 0,
+        "clang_fma": 0,
+        "libm_links": 0,
+        "sm75_ldgsts": 0
+      }
+    },
+    "03_gpu_cpu_capsule_4way_parity_112m_evals": {
+      "pass": true,
+      "info": {
+        "parity_4way": true,
+        "healed_parity_xor": "0xa307b238599d2a51",
+        "real_probe_evals": 112560000,
+        "throughput_Gevals_s": 7.95,
+        "t_hot_gpu_ms": 14.159,
+        "capsule": "hf_r7_healed selfcheck=PASS port=(103,255) PASS"
+      }
+    },
+    "04_peak_rss_stability": {
+      "pass": true,
+      "info": {
+        "rss_10r_kb": 15196,
+        "rss_100r_kb": 14084,
+        "ratio": 0.9268
+      }
+    }
+  }
+}

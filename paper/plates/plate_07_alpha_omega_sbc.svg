@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
+<title>Plate VII. Alpha-Omega Mathematical Frontier &amp; $35 ARM64 SBC Speed Proofs</title>
+<desc>Left: five mathematical and superoptimization frontier milestones. Right: measured wall-clock seconds for the 7-target discovery suite across x86_64 and ARM64 nodes.</desc>
+<rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
+<rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
+<rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
+<path d="M13 25L13 13M13 13L25 13" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
+<path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  MATH FRONTIER AND $35 SBC PROOFS</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE VII</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Alpha-Omega Mathematical Frontier &amp; $35 ARM64 SBC Speed Proofs</text>
+<path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
+<path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
+<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">115 companion Lean 4.37.1 math theorems paired with live from-scratch 7-target discovery runs in under 41 s on $35 ARM64 boards.</text>
+<path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE VII</text>
+<rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
+<path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
+<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Headline mathematical &amp; compiler milestones</text>
+<rect x="48" y="154" width="408" height="57" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
+<rect x="48" y="154" width="5" height="57" fill="#2F4F45"/>
+<text x="62" y="176" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">Andrews-Curtis (All-n Lean 4.37.1)</text>
+<text x="62" y="196" font-size="10.6" fill="#292720" xml:space="preserve">28/28 Table 1 families + D(4) + P6(3)~P6(3)<tspan dy="-0.42em" font-size="72%">&#963;</tspan><tspan dy="0.3024em">; 166,466 MS</tspan></text>
+<rect x="48" y="221" width="408" height="57" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
+<rect x="48" y="221" width="5" height="57" fill="#2B5591"/>
+<text x="62" y="243" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">Kanamori-McAloon &amp; Zero-Seed FMM</text>
+<text x="62" y="263" font-size="10.6" fill="#292720" xml:space="preserve">g(4,5) &gt;= 179 (+5); &lt;3,4,5&gt;_Z=48, &lt;4,4,4&gt;_Z=49 (123.8B flips)</text>
+<rect x="48" y="288" width="408" height="57" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
+<rect x="48" y="288" width="5" height="57" fill="#2F4F45"/>
+<text x="62" y="310" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">Quantum QLDPC &amp; Clifford+T Gates</text>
+<text x="62" y="330" font-size="10.6" fill="#292720" xml:space="preserve">[[144,12,&lt;=12]] Gross code in 51.2 ms; 48/48 Lean gates</text>
+<rect x="48" y="355" width="408" height="57" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
+<rect x="48" y="355" width="5" height="57" fill="#2B5591"/>
+<text x="62" y="377" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">Conway 99-Graph &amp; Atlas Closures</text>
+<text x="62" y="397" font-size="10.6" fill="#292720" xml:space="preserve">21 Lean Conway-99 theorems; 8 new Atlas closures (21/35)</text>
+<rect x="48" y="422" width="408" height="57" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
+<rect x="48" y="422" width="5" height="57" fill="#AA7323"/>
+<text x="62" y="444" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">SoftForge-Opt v1-v4 Compiler &amp; PTX</text>
+<text x="62" y="464" font-size="10.6" fill="#292720" xml:space="preserve">-65.9% LLVM-19 cycles; 11.04x FIPS 203/204; 3.79 T/s PTX</text>
+<rect x="490" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
+<path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
+<text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">7-target discovery suite wall time</text>
+<text x="911" y="136" font-size="11.4" fill="#645F55" text-anchor="end" font-style="italic" xml:space="preserve">seconds, lower is better</text>
+<path d="M506 158L506 412" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="506" y="429" font-size="11.4" fill="#645F55" text-anchor="middle" xml:space="preserve">0s</text>
+<path d="M594 158L594 412" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="594" y="429" font-size="11.4" fill="#645F55" text-anchor="middle" xml:space="preserve">10s</text>
+<path d="M682 158L682 412" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="682" y="429" font-size="11.4" fill="#645F55" text-anchor="middle" xml:space="preserve">20s</text>
+<path d="M770 158L770 412" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="770" y="429" font-size="11.4" fill="#645F55" text-anchor="middle" xml:space="preserve">30s</text>
+<path d="M858 158L858 412" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
+<text x="858" y="429" font-size="11.4" fill="#645F55" text-anchor="middle" xml:space="preserve">40s</text>
+<text x="509" y="174" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">Ryzen 5 5600X (6T AVX2)</text>
+<text x="902" y="174" font-size="11.2" fill="#645F55" text-anchor="end" xml:space="preserve">12.9 MiB RSS</text>
+<path d="M506 180h33.14q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-33.14z" fill="#2F4F45"/>
+<text x="549.64" y="193.65" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">4.05 s</text>
+<rect x="506" y="210.5" width="396" height="43" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
+<text x="509" y="223.5" font-size="12.1" fill="#1C1A16" xml:space="preserve">Core i7-8559U (x86_64)</text>
+<text x="902" y="223.5" font-size="11.2" fill="#645F55" text-anchor="end" xml:space="preserve">11.8 MiB RSS</text>
+<path d="M506 229.5h74.24q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-74.24z" fill="#557A68"/>
+<text x="590.74" y="243.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">8.72 s</text>
+<text x="509" y="273" font-size="12.1" fill="#1C1A16" xml:space="preserve">RK3588 ARM64 (4x A76)</text>
+<text x="902" y="273" font-size="11.2" fill="#645F55" text-anchor="end" xml:space="preserve">12.4 MiB RSS</text>
+<path d="M506 279h78.02q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-78.02z" fill="#2B5591"/>
+<text x="594.52" y="292.65" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">9.15 s</text>
+<rect x="506" y="309.5" width="396" height="43" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
+<text x="509" y="322.5" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">$35 ARM64 SBC (Node A, 4x A53)</text>
+<text x="902" y="322.5" font-size="11.2" fill="#645F55" text-anchor="end" xml:space="preserve">11.6 MiB RSS</text>
+<path d="M506 328.5h323.8q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-323.8z" fill="#AA7323"/>
+<text x="823.3" y="342.15" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">37.08 s</text>
+<text x="509" y="372" font-size="12.1" fill="#1C1A16" font-weight="700" xml:space="preserve">$35 ARM64 SBC (Nodes B/C)</text>
+<text x="902" y="372" font-size="11.2" fill="#645F55" text-anchor="end" xml:space="preserve">10.5-12.8 MiB</text>
+<path d="M506 378h353.81q2.5 0 2.5 2.5v13.5q0 2.5 -2.5 2.5h-353.81z" fill="#AA7323"/>
+<text x="853.31" y="391.65" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">40.49 s</text>
+<path d="M506 158L506 412" fill="none" stroke="#292720" stroke-width="1.05"/>
+<rect x="506" y="444" width="396" height="48" fill="#EFE9D9" stroke="#2F4F45" stroke-width="1" rx="2"/>
+<text x="708" y="463" font-size="11.4" fill="#2F4F45" text-anchor="middle" font-weight="700" xml:space="preserve">All 7 targets solved from zero seeds on $35 ARM64 SBCs in &lt; 41 s</text>
+<text x="708" y="481" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">7-way bit-exact parity across x86_64, ARM64 &amp; RTX 3070 (0 FMA)</text>
+</svg>

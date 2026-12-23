@@ -1,0 +1,23 @@
+{
+  "id": "sd-softdeck-128-bijection",
+  "prefix": "sd",
+  "cycle": 99,
+  "stratum": 8,
+  "domain": "combinatorial-bijection",
+  "author": "libsoftdeck",
+  "title": "Zero-RAM 10^34 Factored Generalized Feistel Bijection & HWM1 Seal",
+  "lawLine": "Balanced factored Feistel permutes 10^34 in 16 bytes.",
+  "opticalLaw": "Zero-retry bijective scattering eliminates warp-lane aliasing across 10^34 phase bins.",
+  "ioSignature": "void sd_c_biject128_fwd(uint64_t in_L, uint64_t in_R, uint64_t A, uint64_t B, uint64_t k0, uint64_t k1, uint64_t *out_L, uint64_t *out_R)",
+  "invariants": [
+    "Exact O(1) left and right inverse over [0, A) x [0, B)",
+    "Zero hardware 64-bit division (1-subtract Barrett mul-hi)",
+    "Fail-closed HWM1 MAC64 authentication rejects 1-bit tamper"
+  ],
+  "selfcheck": "sd_selfcheck",
+  "port": "sd_port",
+  "portMeaning": "Maps real excitation vector into [0,10^17)^2, applies 6-round factored bijection, verifies exact inverse, and outputs normalized coordinates.",
+  "organ": null,
+  "dependsOn": [],
+  "bridges": []
+}
