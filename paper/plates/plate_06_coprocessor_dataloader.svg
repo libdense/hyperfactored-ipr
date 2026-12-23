@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
-<title>Plate VI. SoftWarpDataLoader Scale Wall &amp; Compositional Verification Co-Processor</title>
-<desc>Left: SoftWarpDataLoader latency and flat RAM against PyTorch/NumPy O(M) limits. Right: five-layer compositional verification and silicon co-processor stack.</desc>
+<title>plate VI. softwarp-dataloader scale wall &amp; compositional verification co-processor</title>
+<desc>Left: softwarp-dataloader latency and flat ram against pytorch/numpy O(M) limits. Right: five-layer compositional verification and silicon co-processor stack.</desc>
 <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
 <rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
 <rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
@@ -8,74 +8,74 @@
 <path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
-<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  DATALOADER AND SILICON CO-PROCESSOR</text>
-<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE VI</text>
-<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">SoftWarpDataLoader Scale Wall &amp; Compositional Verification Co-Processor</text>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">hyperfactor-ipr  &#183;  dataloader and silicon co-processor</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">plate vi</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">softwarp-dataloader scale wall &amp; compositional verification co-processor</text>
 <path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
 <path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
 <text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Flat O(1) memory sampling across 10<tspan dy="-0.42em" font-size="72%">15</tspan><tspan dy="0.3024em"> tokens and 1.2&#215;10</tspan><tspan dy="-0.42em" font-size="72%">30</tspan><tspan dy="0.3024em"> pairs paired with sub-millisecond compositional verification and code synthesis.</tspan></text>
 <path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
-<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE VI</text>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">aquarius lab  &#183;  merlin numa  &#183;  plate vi</text>
 <rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
-<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">SoftWarpDataLoader vs PyTorch / NumPy</text>
+<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">softwarp-dataloader vs pytorch / numpy</text>
 <rect x="48" y="154" width="408" height="48" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="48" y="154" width="5" height="48" fill="#2F4F45"/>
 <text x="61" y="174" font-size="11.6" fill="#1C1A16" font-weight="700" xml:space="preserve">M = 10<tspan dy="-0.42em" font-size="72%">6</tspan></text>
-<text x="184" y="174" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">SoftWarp: 6.45 ms (1.1 MiB)</text>
+<text x="184" y="174" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">softwarp: 6.45 ms (1.1 MiB)</text>
 <text x="61" y="193" font-size="10.6" fill="#645F55" xml:space="preserve">Baseline:</text>
-<text x="122" y="193" font-size="10.8" fill="#292720" xml:space="preserve">NumPy: 18.6 ms (2.87x)</text>
+<text x="122" y="193" font-size="10.8" fill="#292720" xml:space="preserve">numpy: 18.6 ms (2.87x)</text>
 <rect x="48" y="210" width="408" height="48" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="48" y="210" width="5" height="48" fill="#2F4F45"/>
 <text x="61" y="230" font-size="11.6" fill="#1C1A16" font-weight="700" xml:space="preserve">M = 10<tspan dy="-0.42em" font-size="72%">8</tspan></text>
-<text x="184" y="230" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">SoftWarp: 5.79 ms (1.1 MiB)</text>
+<text x="184" y="230" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">softwarp: 5.79 ms (1.1 MiB)</text>
 <text x="61" y="249" font-size="10.6" fill="#645F55" xml:space="preserve">Baseline:</text>
-<text x="122" y="249" font-size="10.8" fill="#292720" xml:space="preserve">Torch: 2,197 ms (379x)</text>
+<text x="122" y="249" font-size="10.8" fill="#292720" xml:space="preserve">torch: 2,197 ms (379x)</text>
 <rect x="48" y="266" width="408" height="48" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="48" y="266" width="5" height="48" fill="#9E4238"/>
 <text x="61" y="286" font-size="11.6" fill="#1C1A16" font-weight="700" xml:space="preserve">M = 10<tspan dy="-0.42em" font-size="72%">12</tspan></text>
-<text x="184" y="286" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">SoftWarp: 6.42 ms (1.1 MiB)</text>
+<text x="184" y="286" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">softwarp: 6.42 ms (1.1 MiB)</text>
 <text x="61" y="305" font-size="10.6" fill="#645F55" xml:space="preserve">Baseline:</text>
-<text x="122" y="305" font-size="10.8" fill="#9E4238" font-weight="700" xml:space="preserve">Torch/NP: LIMIT_ERR / OOM</text>
+<text x="122" y="305" font-size="10.8" fill="#9E4238" font-weight="700" xml:space="preserve">torch/np: limit_err / oom</text>
 <rect x="48" y="322" width="408" height="48" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="48" y="322" width="5" height="48" fill="#9E4238"/>
 <text x="61" y="342" font-size="11.6" fill="#1C1A16" font-weight="700" xml:space="preserve">M = 10<tspan dy="-0.42em" font-size="72%">15</tspan></text>
-<text x="184" y="342" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">SoftWarp: 6.80 ms (1.1 MiB)</text>
+<text x="184" y="342" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">softwarp: 6.80 ms (1.1 MiB)</text>
 <text x="61" y="361" font-size="10.6" fill="#645F55" xml:space="preserve">Baseline:</text>
 <text x="122" y="361" font-size="10.8" fill="#9E4238" font-weight="700" xml:space="preserve">8 PB array (OOM)</text>
 <rect x="48" y="378" width="408" height="48" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="48" y="378" width="5" height="48" fill="#2B5591"/>
 <text x="61" y="398" font-size="11.6" fill="#1C1A16" font-weight="700" xml:space="preserve">1.2&#215;10<tspan dy="-0.42em" font-size="72%">30</tspan><tspan dy="0.3024em"> pairs</tspan></text>
-<text x="184" y="398" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">SoftWarp: 7.81B pairs/s VRAM</text>
+<text x="184" y="398" font-size="11" fill="#2F4F45" font-weight="700" xml:space="preserve">softwarp: 7.81B pairs/s vram</text>
 <text x="61" y="417" font-size="10.6" fill="#645F55" xml:space="preserve">Baseline:</text>
 <text x="122" y="417" font-size="10.8" fill="#292720" xml:space="preserve">Shuffle impossible</text>
 <rect x="48" y="440" width="408" height="52" fill="#EFE9D9" stroke="#2B5591" stroke-width="1" rx="2"/>
-<text x="252" y="460" font-size="11.5" fill="#2B5591" text-anchor="middle" font-weight="700" xml:space="preserve">Zero-RAM elastic resharding: 1 -&gt; 4 -&gt; 8 -&gt; 16 GPUs</text>
+<text x="252" y="460" font-size="11.5" fill="#2B5591" text-anchor="middle" font-weight="700" xml:space="preserve">zero-ram elastic resharding: 1 -&gt; 4 -&gt; 8 -&gt; 16 gpus</text>
 <text x="252" y="479" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">0 duplicates  |  0 drops  |  O(1) deterministic checkpoint jump</text>
 <rect x="490" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
-<text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Compositional verification &amp; co-processor stack</text>
+<text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">compositional verification &amp; co-processor stack</text>
 <rect x="504" y="154" width="408" height="48" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="154" width="5" height="48" fill="#2F4F45"/>
-<text x="517" y="174" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F1  Sheaf-IPR (15.4 KiB L1d CSR, 256 sh)</text>
-<text x="517" y="193" font-size="10.6" fill="#292720" xml:space="preserve">41.84 ns N5 branch (23.9M/s) | 1.005x O(deg) scaling</text>
+<text x="517" y="174" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F1  sheaf-ipr (15.4 KiB L1d CSR, 256 sh)</text>
+<text x="517" y="193" font-size="10.6" fill="#292720" xml:space="preserve">41.84 ns n5 branch (23.9M/s) | 1.005x O(deg) scaling</text>
 <rect x="504" y="210" width="408" height="48" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="210" width="5" height="48" fill="#2B5591"/>
-<text x="517" y="230" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F2  N3a Known-Bits + RV32I Abstract VM</text>
+<text x="517" y="230" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F2  n3a known-bits + rv32i abstract vm</text>
 <text x="517" y="249" font-size="10.6" fill="#292720" xml:space="preserve">0.79 ns 2<tspan dy="-0.42em" font-size="72%">64</tspan><tspan dy="0.3024em"> proof (1.26B/s) | -51.5% MCA | wrap-sound</tspan></text>
 <rect x="504" y="266" width="408" height="48" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="266" width="5" height="48" fill="#2F4F45"/>
-<text x="517" y="286" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F3  EqSat-IPR (L1d Congruence Closure)</text>
+<text x="517" y="286" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F3  eqsat-ipr (l1d congruence closure)</text>
 <text x="517" y="305" font-size="10.6" fill="#292720" xml:space="preserve">1.055 us spec+rollback (948K/s) | 0 heap | memcmp==0</text>
 <rect x="504" y="322" width="408" height="48" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="322" width="5" height="48" fill="#AA7323"/>
-<text x="517" y="342" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F4  Audit10K + L1 Incremental Seal</text>
+<text x="517" y="342" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F4  audit10k + l1 incremental seal</text>
 <text x="517" y="361" font-size="10.6" fill="#292720" xml:space="preserve">1,000,000 audits in 45.91 ms ($0) | 343,205x 20 B seal</text>
 <rect x="504" y="378" width="408" height="48" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="378" width="5" height="48" fill="#2B5591"/>
-<text x="517" y="398" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F5  CodeFactory (256 sh, 21,020 LOC)</text>
-<text x="517" y="417" font-size="10.6" fill="#292720" xml:space="preserve">122.75 ms (0.74 ms edit) | 0 bugs | 50.49 Gevals/s GPU</text>
+<text x="517" y="398" font-size="11.8" fill="#1C1A16" font-weight="700" xml:space="preserve">F5  codefactory (256 sh, 21,020 LOC)</text>
+<text x="517" y="417" font-size="10.6" fill="#292720" xml:space="preserve">122.75 ms (0.74 ms edit) | 0 bugs | 50.49 Gevals/s gpu</text>
 <rect x="504" y="440" width="408" height="52" fill="#EFE9D9" stroke="#2F4F45" stroke-width="1" rx="2"/>
 <text x="708" y="460" font-size="11.5" fill="#2F4F45" text-anchor="middle" font-weight="700" xml:space="preserve">10-way cross-arch parity: 0xafed657aecc5aa31</text>
-<text x="708" y="479" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">24 Lean 4.37.1 modules (339 decls)  |  0 sorry  |  0 axioms</text>
+<text x="708" y="479" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">24 lean 4.37.1 modules (339 decls)  |  0 sorry  |  0 axioms</text>
 </svg>

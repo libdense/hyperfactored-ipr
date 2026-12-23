@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
-<title>Plate IV. Merlin Funnel Observed Stopping &amp; Merlin Tunnel Transport</title>
-<desc>Left: modeled speedup versus full exact verification for two proxy correlations. Right: byte cuts and N3a elapsed-time speedups on a log10 axis.</desc>
+<title>plate IV. merlin funnel observed stopping &amp; merlin tunnel transport</title>
+<desc>Left: modeled speedup versus full exact verification for two proxy correlations. Right: byte cuts and n3a elapsed-time speedups on a log10 axis.</desc>
 <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
 <rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
 <rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
@@ -8,20 +8,20 @@
 <path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
-<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  VERIFICATION AND TRANSPORT</text>
-<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE IV</text>
-<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Merlin Funnel Observed Stopping &amp; Merlin Tunnel Transport</text>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">hyperfactor-ipr  &#183;  verification and transport</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">plate iv</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">merlin funnel observed stopping &amp; merlin tunnel transport</text>
 <path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
 <path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
-<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Modeled FLOP savings grow across tested Tier-3 scout counts; Merlin Tunnels cut wire bytes and N3a skips inactive tiles.</text>
+<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Modeled FLOP savings grow across tested Tier-3 scout counts; merlin tunnels cut wire bytes and n3a skips inactive tiles.</text>
 <path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
-<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE IV</text>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">aquarius lab  &#183;  merlin numa  &#183;  plate iv</text>
 <rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
 <text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Funnel speedup vs full exact verification</text>
 <path d="M50 159L76 159" fill="none" stroke="#2F4F45" stroke-width="2.3"/>
 <circle cx="63" cy="159" r="4" fill="#2F4F45" stroke="#2F4F45" stroke-width="1.8"/>
-<text x="86" y="163" font-size="12.6" fill="#1C1A16" font-weight="600" xml:space="preserve">&#961; = 0.97 (N4 slab proxy)</text>
+<text x="86" y="163" font-size="12.6" fill="#1C1A16" font-weight="600" xml:space="preserve">&#961; = 0.97 (n4 slab proxy)</text>
 <path d="M50 179L76 179" fill="none" stroke="#2B5591" stroke-width="2.3"/>
 <circle cx="63" cy="179" r="4" fill="#F8F4EA" stroke="#2B5591" stroke-width="1.8"/>
 <text x="86" y="183" font-size="12.6" fill="#1C1A16" xml:space="preserve">&#961; = 0.92 (low-precision proxy)</text>
@@ -84,9 +84,9 @@
 <path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
 <text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Byte cuts and timed speedups, log10</text>
 <rect x="506" y="154" width="11" height="11" fill="#2B5591" rx="1.5"/>
-<text x="523" y="164" font-size="11.8" fill="#292720" xml:space="preserve">Merlin Tunnel bytes cut</text>
+<text x="523" y="164" font-size="11.8" fill="#292720" xml:space="preserve">merlin tunnel bytes cut</text>
 <rect x="712" y="154" width="11" height="11" fill="#AA7323" rx="1.5"/>
-<text x="729" y="164" font-size="11.8" fill="#292720" xml:space="preserve">N3a elapsed-time speedup</text>
+<text x="729" y="164" font-size="11.8" fill="#292720" xml:space="preserve">n3a elapsed-time speedup</text>
 <path d="M506 184L506 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
 <text x="506" y="491" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">0</tspan></text>
 <path d="M572 184L572 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
@@ -101,21 +101,21 @@
 <text x="836" y="491" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">5</tspan></text>
 <path d="M902 184L902 474" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
 <text x="902" y="491" font-size="11.6" fill="#645F55" text-anchor="middle" xml:space="preserve">10<tspan dy="-0.42em" font-size="72%">6</tspan></text>
-<text x="509" y="198" font-size="12.6" fill="#1C1A16" xml:space="preserve">T-N4 coarse stratum</text>
+<text x="509" y="198" font-size="12.6" fill="#1C1A16" xml:space="preserve">t-n4 coarse stratum</text>
 <text x="902" y="198" font-size="11.6" fill="#645F55" text-anchor="end" xml:space="preserve">2,072 B vs 4 KiB</text>
 <path d="M506 204h17.08q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-17.08z" fill="#2B5591"/>
 <text x="533.58" y="217.15" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">1.98&#215;</text>
 <rect x="506" y="232.8" width="396" height="42" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
-<text x="509" y="245.8" font-size="12.6" fill="#1C1A16" xml:space="preserve">N3a vacuum skip (GPU)</text>
+<text x="509" y="245.8" font-size="12.6" fill="#1C1A16" xml:space="preserve">n3a vacuum skip (gpu)</text>
 <text x="902" y="245.8" font-size="11.6" fill="#645F55" text-anchor="end" xml:space="preserve">90% vacuum</text>
 <path d="M506 251.8h46.88q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-46.88z" fill="#AA7323"/>
 <text x="563.38" y="264.95" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">5.60&#215;</text>
-<text x="509" y="293.6" font-size="12.6" fill="#1C1A16" xml:space="preserve">N3a vacuum skip (CPU)</text>
+<text x="509" y="293.6" font-size="12.6" fill="#1C1A16" xml:space="preserve">n3a vacuum skip (cpu)</text>
 <text x="902" y="293.6" font-size="11.6" fill="#645F55" text-anchor="end" xml:space="preserve">89.8% vac + L1d</text>
 <path d="M506 299.6h64.4q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-64.4z" fill="#AA7323"/>
 <text x="580.9" y="312.75" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">10.32&#215;</text>
 <rect x="506" y="328.4" width="396" height="42" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
-<text x="509" y="341.4" font-size="12.6" fill="#1C1A16" xml:space="preserve">T-N2 sparse XOR</text>
+<text x="509" y="341.4" font-size="12.6" fill="#1C1A16" xml:space="preserve">t-n2 sparse xor</text>
 <text x="902" y="341.4" font-size="11.6" fill="#645F55" text-anchor="end" xml:space="preserve">280 B vs 128 KiB</text>
 <path d="M506 347.4h173.74q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-173.74z" fill="#2B5591"/>
 <text x="690.24" y="360.55" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">468.11&#215;</text>
@@ -124,7 +124,7 @@
 <path d="M506 395.2h216.05q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-216.05z" fill="#2B5591"/>
 <text x="732.55" y="408.35" font-size="12.5" fill="#1C1A16" font-weight="700" xml:space="preserve">2,048&#215;</text>
 <rect x="506" y="424" width="396" height="42" fill="#EFE9D9" stroke="none" stroke-width="0.8" opacity="0.55"/>
-<text x="509" y="437" font-size="12.6" fill="#1C1A16" font-weight="600" xml:space="preserve">HWM1 10M stream</text>
+<text x="509" y="437" font-size="12.6" fill="#1C1A16" font-weight="600" xml:space="preserve">hwm1 10M stream</text>
 <text x="902" y="437" font-size="11.6" fill="#645F55" text-anchor="end" xml:space="preserve">1,408 B vs 160 MB</text>
 <path d="M506 443h331.16q2.5 0 2.5 2.5v12.5q0 2.5 -2.5 2.5h-331.16z" fill="#2B5591"/>
 <text x="830.66" y="456.15" font-size="12.5" fill="#F8F4EA" text-anchor="end" font-weight="700" xml:space="preserve">113,636&#215;</text>

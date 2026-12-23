@@ -7,8 +7,8 @@ Usage:
 
 Zero external Python dependencies. Generates:
   - paper/plates/plate_01_hierarchy.svg .. plate_08_cross_domain_ecosystem.svg
-  - paper/HyperFactored_IPR_Preprint_v1.0.0.html (intermediate print source)
-  - paper/HyperFactored_IPR_Preprint_v1.0.0.pdf  (via headless Chromium)
+  - paper/hyperfactor_ipr_preprint_v1.0.1.html (intermediate print source)
+  - paper/hyperfactor_ipr_preprint_v1.0.1.pdf  (via headless chromium)
 """
 
 from __future__ import annotations
@@ -27,8 +27,8 @@ CSS_PATH = PAPER_DIR / "dense_plates_preprint.css"
 PLATES_SCRIPT = PAPER_DIR / "generate_preprint_plates.py"
 PLATES_DIR = PAPER_DIR / "plates"
 COVER_ART = PLATES_DIR / "cover_centerpiece.jpg"
-HTML_OUT = PAPER_DIR / "HyperFactored_IPR_Preprint_v1.0.0.html"
-PDF_OUT = PAPER_DIR / "HyperFactored_IPR_Preprint_v1.0.0.pdf"
+HTML_OUT = PAPER_DIR / "hyperfactor_ipr_preprint_v1.0.1.html"
+PDF_OUT = PAPER_DIR / "hyperfactor_ipr_preprint_v1.0.1.pdf"
 
 COVER_EPIGRAPH = (
     "May I remind you again this is a dream, and in dreams you can do anything you darn please."
@@ -38,62 +38,62 @@ COVER_EPIGRAPH = (
 PLATE_FIGURES = {
     "plate1": (
         "plates/plate_01_hierarchy.svg",
-        "Bijective virtual addressing and 3-level heat-map pyramid over shared N4 and sparse N5 XOR undo",
-        "<strong>Plate I.</strong> Bijective virtual addressing via SoftDeck and SoftWarp (9.12 KiB L1d) "
-        "feeding the schematic 3-level heat-map pyramid (L0 16.0 KiB L1d, L1 1.00 MiB L2, L2 128 B register "
-        "N2 window with N3a vacuum skipping) over one shared immutable N4 master slab paired with sparse &le; 128 B N5 XOR undo.",
+        "bijective virtual addressing and 3-level heat-map pyramid over shared n4 and sparse n5 xor undo",
+        "<strong>plate i.</strong> bijective virtual addressing via softdeck and softwarp (9.12 kib l1d) "
+        "feeding the schematic 3-level heat-map pyramid (l0 16.0 kib l1d, l1 1.00 mib l2, l2 128 b register "
+        "n2 window with n3a vacuum skipping) over one shared immutable n4 master slab paired with sparse &le; 128 b n5 xor undo.",
     ),
     "plate2": (
         "plates/plate_02_ipr_ablation.svg",
-        "Bidirectional IPR meet-in-the-middle loop and six-way 10^256 entropy ablation",
-        "<strong>Plate II.</strong> Iterative Prehistory Repositioning (IPR) bidirectional meet-in-the-middle "
-        "loop returning to the shared N4 anchor (left) and controlled six-way ablation on the 850.41-bit (10<sup>256</sup>) "
-        "structured oracle (right), showing how coupled block-factored IPR clears the 2<sup>&minus;32</sup> joint-zoom cliff "
+        "bidirectional ipr meet-in-the-middle loop and six-way 10^256 entropy ablation",
+        "<strong>plate ii.</strong> iterative prehistory repositioning (ipr) bidirectional meet-in-the-middle "
+        "loop returning to the shared n4 anchor (left) and controlled six-way ablation on the 850.41-bit (10<sup>256</sup>) "
+        "structured oracle (right), showing how coupled block-factored ipr clears the 2<sup>&minus;32</sup> joint-zoom cliff "
         "to collapse 809.59 bits (95.2% of initial log<sub>2</sub>-volume) in 48.41 ms.",
     ),
     "plate3": (
         "plates/plate_03_ipr_v2_shadow_z3.svg",
-        "Next-generation IPR v2, RG-IPR multi-scale collapse, and Shadow-Inverse v3 vs Z3 4.8.12",
-        "<strong>Plate III.</strong> Search collapse factors across Asymmetric IPR v2, Multi-Pole Scaffolding, "
-        "IPR-Proof, RG-IPR (16,384 steps in 0.278 ms), and Shadow-Inverse v2/v3 (left), paired with native C-API "
-        "head-to-head speedups of Shadow-Inverse v3 against Microsoft Z3 4.8.12 on QF_BV (791.74&times; overall, "
+        "next-generation ipr v2, rg-ipr multi-scale collapse, and shadow-inverse v3 vs z3 4.8.12",
+        "<strong>plate iii.</strong> search collapse factors across asymmetric ipr v2, multi-pole scaffolding, "
+        "ipr-proof, rg-ipr (16,384 steps in 0.278 ms), and shadow-inverse v2/v3 (left), paired with native c-api "
+        "head-to-head speedups of shadow-inverse v3 against microsoft z3 4.8.12 on qf_bv (791.74&times; overall, "
         "192/192 exact agreement) (right).",
     ),
     "plate4": (
         "plates/plate_04_merlin_funnel_tunnel.svg",
-        "Merlin Funnel stopping speedup curves and Merlin Tunnel log10 byte cuts with N3a elapsed-time speedups",
-        "<strong>Plate IV.</strong> Merlin Funnel modeled FLOP speedup across Tier-3 scout counts "
-        "N<sub>scout</sub> &isin; {16, 64, 256, 1024} (left) and log<sub>10</sub> Merlin Tunnel wire byte cuts "
-        "alongside N3a elapsed-time vacuum speedups (right).",
+        "merlin funnel stopping speedup curves and merlin tunnel log10 byte cuts with n3a elapsed-time speedups",
+        "<strong>plate iv.</strong> merlin funnel modeled flop speedup across tier-3 scout counts "
+        "N<sub>scout</sub> &isin; {16, 64, 256, 1024} (left) and log<sub>10</sub> merlin tunnel wire byte cuts "
+        "alongside n3a elapsed-time vacuum speedups (right).",
     ),
     "plate5": (
         "plates/plate_05_coevolve_silicon.svg",
-        "Controlled 3-way co-evolution A/B results and bare-silicon RTX 3070 throughput",
-        "<strong>Plate V.</strong> Controlled 3-way A/B observed for joint discrete-code and analytical RevAct "
+        "controlled 3-way co-evolution a/b results and bare-silicon rtx 3070 throughput",
+        "<strong>plate v.</strong> controlled 3-way a/b observed for joint discrete-code and analytical revact "
         "co-evolution against frozen-code and frozen-weights baselines with zero anchor drift (left), "
-        "paired with bare-silicon NVIDIA RTX 3070 (sm_86) measured throughput across three in-repo receipt benchmarks "
-        "(7.95, 5.10, 3.58 Gevals/s) and two companion/pyramid benchmarks (181.80, 65.39 Gevals/s) (right).",
+        "paired with bare-silicon nvidia rtx 3070 (sm_86) measured throughput across three in-repo receipt benchmarks "
+        "(7.95, 5.10, 3.58 gevals/s) and two companion/pyramid benchmarks (181.80, 65.39 gevals/s) (right).",
     ),
     "plate6": (
         "plates/plate_06_coprocessor_dataloader.svg",
-        "SoftWarpDataLoader scale wall and five-layer compositional verification co-processor stack",
-        "<strong>Plate VI.</strong> SoftWarpDataLoader flat O(1) memory sampling across 10<sup>6</sup>&ndash;10<sup>15</sup> "
-        "tokens and 1.2&times;10<sup>30</sup> pairs against PyTorch/NumPy O(M) limits (left), paired with the five-layer "
-        "compositional verification and agent silicon co-processor stack (Sheaf-IPR, N3a Abstract-IPR, EqSat-IPR, "
-        "Audit10K, Sharded-IPR-CodeFactory; 10-way parity 0xafed657aecc5aa31) (right).",
+        "softwarp-dataloader scale wall and five-layer compositional verification co-processor stack",
+        "<strong>plate vi.</strong> softwarp-dataloader flat O(1) memory sampling across 10<sup>6</sup>&ndash;10<sup>15</sup> "
+        "tokens and 1.2&times;10<sup>30</sup> pairs against pytorch/numpy O(M) limits (left), paired with the five-layer "
+        "compositional verification and agent silicon co-processor stack (sheaf-ipr, n3a abstract-ipr, eqsat-ipr, "
+        "audit10k, sharded-ipr-codefactory; 10-way parity 0xafed657aecc5aa31) (right).",
     ),
     "plate7": (
         "plates/plate_07_alpha_omega_sbc.svg",
-        "Alpha-Omega mathematical frontier milestones and bare-silicon $35 ARM64 SBC discovery speeds",
-        "<strong>Plate VII.</strong> Five headline mathematical and compiler superoptimization milestones backed "
-        "by 115 companion pure-kernel Lean 4.37.1 math theorems (left), paired with live from-scratch 7-target "
-        "bare-silicon wall times across x86_64 and $35 ARM64 SBCs (&lt; 41 s, 10.5&ndash;12.8 MiB PeakRSS, 7-way parity) (right).",
+        "alpha-omega mathematical frontier milestones and bare-silicon $35 arm64 sbc discovery speeds",
+        "<strong>plate vii.</strong> five headline mathematical and compiler superoptimization milestones backed "
+        "by 115 companion pure-kernel lean 4.37.1 math theorems (left), paired with live from-scratch 7-target "
+        "bare-silicon wall times across x86_64 and $35 arm64 sbcs (&lt; 41 s, 10.5&ndash;12.8 mib peak rss, 7-way parity) (right).",
     ),
     "plate8": (
         "plates/plate_08_cross_domain_ecosystem.svg",
-        "N1 vs N2 nesting density and five verified cross-domain companion systems",
-        "<strong>Plate VIII.</strong> Deterministic N1 byte-in-byte exponential memory blowup ((16/7)<sup>d</sup>) "
-        "versus N2 copy-on-write sparse overlay density (1.252&times;, 204.5&times; denser at 256 branches) "
+        "n1 vs n2 nesting density and five verified cross-domain companion systems",
+        "<strong>plate viii.</strong> deterministic n1 byte-in-byte exponential memory blowup ((16/7)<sup>d</sup>) "
+        "versus n2 copy-on-write sparse overlay density (1.252&times;, 204.5&times; denser at 256 branches) "
         "(left), paired with five verified cross-domain companion production systems (right).",
     ),
 }
@@ -296,7 +296,7 @@ def parse_table(lines: List[str], start: int) -> Tuple[str, int]:
     total_chars = sum(len(r) for r in data_rows)
     header_joined = " ".join(headers)
     classes: List[str] = []
-    if "Lean 4 Proof File" in header_joined:
+    if "lean 4 proof file" in header_joined.lower():
         classes.append("compact-lean")
     elif len(data_rows) <= 8 and total_chars < 1150:
         classes.append("keep")
@@ -321,7 +321,7 @@ def parse_table(lines: List[str], start: int) -> Tuple[str, int]:
             )
         tr_cls = ""
         joined = " ".join(cells)
-        if "**`full_hyperfactored_ipr`**" in joined or "**Joint Code x Analytical" in joined:
+        if "**`full_hyperfactored_ipr`**" in joined or "**Joint Code x Analytical" in joined or "**joint code x analytical" in joined.lower():
             tr_cls = ' class="best"'
         out.append(f"<tr{tr_cls}>")
         for idx, c in enumerate(cells):
@@ -351,9 +351,9 @@ def build_html(md_text: str) -> str:
         title = lines[i][2:].strip()
         i += 1
 
-    while i < len(lines) and lines[i].strip() != "## Abstract":
+    while i < len(lines) and lines[i].strip().lower() != "## abstract":
         i += 1
-    if i < len(lines) and lines[i].strip() == "## Abstract":
+    if i < len(lines) and lines[i].strip().lower() == "## abstract":
         i += 1
         cur: List[str] = []
         while i < len(lines) and not lines[i].startswith("## ") and lines[i].strip() != "---":
@@ -503,16 +503,16 @@ def build_html(md_text: str) -> str:
             i += 1
         para = " ".join(para_lines)
 
-        if para.startswith("**Hard Negative Boundary"):
-            stripped = re.sub(r"^\*\*Hard Negative Boundary[^*]*:\*\*\s*", "", para)
+        if para.lower().startswith("**hard negative boundary"):
+            stripped = re.sub(r"^\*\*[^*]*:\*\*\s*", "", para)
             body_blocks.append(
-                f'<aside class="callout-boundary" data-label="Hard Negative Boundary (Cryptographic Preimage Resistance)">'
+                f'<aside class="callout-boundary" data-label="hard negative boundary (cryptographic preimage resistance)">'
                 f"<p>{inline_md(stripped)}</p></aside>"
             )
-        elif para.startswith("**Key Structural Finding"):
-            stripped = re.sub(r"^\*\*Key Structural Finding:\*\*\s*", "", para)
+        elif para.lower().startswith("**key structural finding"):
+            stripped = re.sub(r"^\*\*[^*]*:\*\*\s*", "", para)
             body_blocks.append(
-                f'<aside class="callout-insight" data-label="Key Structural Finding">'
+                f'<aside class="callout-insight" data-label="key structural finding">'
                 f"<p>{inline_md(stripped)}</p></aside>"
             )
         else:
@@ -536,19 +536,19 @@ def build_html(md_text: str) -> str:
     <div class="cover-frame-outer">
       <div class="cover-frame-inner">
         <div class="cover-header">
-          <p class="cover-kicker">Aquarius Lab &middot; Research Monograph</p>
-          <h1 class="cover-title">HyperFactored-IPR</h1>
+          <p class="cover-kicker">aquarius lab &middot; research monograph</p>
+          <h1 class="cover-title">hyperfactor-ipr</h1>
           <div class="cover-rule" aria-hidden="true"></div>
-          <p class="cover-subtitle">Bijective Virtual Addressing, Iterative Prehistory Repositioning, Merlin Tunnels, Merlin Funnels, and Reversible Hierarchical Co-Evolution</p>
+          <p class="cover-subtitle">bijective virtual addressing, iterative prehistory repositioning, merlin tunnels, merlin funnels, and reversible hierarchical co-evolution</p>
         </div>
 
         <div class="cover-artwork-wrap">
-          <img class="cover-artwork" src="plates/cover_centerpiece.jpg" alt="Architectural geometric engraving of the three-level HyperFactored-IPR heat-map pyramid, Prussian-blue bijective Feistel braids, concentric prehistory wavefronts, and central octahedral reversible core">
+          <img class="cover-artwork" src="plates/cover_centerpiece.jpg" alt="architectural geometric engraving of the three-level hyperfactor-ipr heat-map pyramid, bijective feistel braids, concentric prehistory wavefronts, and central octahedral reversible core">
         </div>
 
         <div class="cover-byline">
-          <p class="cover-author">Merlin Numa</p>
-          <p class="cover-org">Aquarius Lab</p>
+          <p class="cover-author">merlin numa</p>
+          <p class="cover-org">aquarius lab</p>
         </div>
 
         <div class="cover-epigraph-block">
@@ -580,10 +580,10 @@ def build_html(md_text: str) -> str:
 
 <article class="preprint">
   <header class="title-banner">
-    <p class="kicker">Aquarius Lab Research Monograph</p>
+    <p class="kicker">aquarius lab research monograph &middot; v1.0.1</p>
     <h1>{html.escape(title)}</h1>
-    <p class="subtitle">C11, CUDA, freestanding WebAssembly, and Python systems with Lean 4.37.1 proofs for core algebraic invariants</p>
-    <p class="authors"><strong>Aquarius Lab</strong> &middot; <strong>Merlin Numa</strong> (Aquarius Lab)</p>
+    <p class="subtitle">c11, cuda, freestanding webassembly, and python systems with lean 4.37.1 proofs for core algebraic invariants</p>
+    <p class="authors"><strong>aquarius lab</strong> &middot; <strong>merlin numa</strong> (aquarius lab)</p>
     <nav class="meta-links" aria-label="Publication links">
       <a href="https://aquariuslab.org/">aquariuslab.org</a>
       <a href="https://github.com/aquariuslab">github.com/aquariuslab</a>
@@ -591,34 +591,34 @@ def build_html(md_text: str) -> str:
       <a href="https://github.com/libdense/hyperfactored-ipr">github.com/libdense/hyperfactored-ipr</a>
       <a href="https://x.com/merlin_numa">@merlin_numa</a>
       <a href="https://x.com/aquariuslab">@aquariuslab</a>
-      <span>Apache-2.0 License &middot; December 2026</span>
+      <span>apache-2.0 license &middot; december 2026</span>
     </nav>
   </header>
 
   <section class="abstract">
-    <h2>Abstract</h2>
+    <h2>abstract</h2>
 {abstract_html}
-    <p class="keywords"><strong>Keywords:</strong> Bijective addressing; weighted sampling without replacement; Iterative Prehistory Repositioning (IPR); Merlin Tunnels; Merlin Funnels; Lean 4 formal verification; reversible co-evolution.</p>
+    <p class="keywords"><strong>keywords:</strong> hyperfactor-ipr; bijective addressing; weighted sampling without replacement; iterative prehistory repositioning (ipr); merlin tunnels; merlin funnels; lean 4 formal verification; reversible co-evolution.</p>
   </section>
 
 {body_html}
 
   <section class="references">
-    <h2>References</h2>
+    <h2>references</h2>
     <ol>
 {refs_html}
     </ol>
   </section>
 
   <footer class="colophon">
-    Published by <strong>Aquarius Lab</strong> (<a href="https://aquariuslab.org/">https://aquariuslab.org/</a> &middot;
+    published by <strong>aquarius lab</strong> (<a href="https://aquariuslab.org/">https://aquariuslab.org/</a> &middot;
     <a href="https://github.com/aquariuslab">https://github.com/aquariuslab</a> &middot;
     <a href="https://x.com/aquariuslab">@aquariuslab</a>) &middot;
-    Merlin Numa (<a href="https://x.com/merlin_numa">@merlin_numa</a>) &middot;
-    Source &amp; Reproducibility Archive: <a href="https://github.com/colonytech/hyperfactored-ipr">https://github.com/colonytech/hyperfactored-ipr</a> &middot;
+    merlin numa (<a href="https://x.com/merlin_numa">@merlin_numa</a>) &middot;
+    source &amp; reproducibility archive: <a href="https://github.com/colonytech/hyperfactored-ipr">https://github.com/colonytech/hyperfactored-ipr</a> &middot;
     <a href="https://github.com/libdense/hyperfactored-ipr">https://github.com/libdense/hyperfactored-ipr</a> &middot;
-    Licensed under the <strong>Apache License, Version 2.0</strong>.
-    Reproducible via <code>python3 -B -O paper/build_pdf.py</code> and <code>python3 -B -O scripts/verify_all.py</code>.
+    licensed under the <strong>apache license, version 2.0</strong>.
+    reproducible via <code>python3 -B -O paper/build_pdf.py</code> and <code>python3 -B -O scripts/verify_all.py</code>.
   </footer>
 </article>
 </body>
@@ -684,13 +684,13 @@ def main() -> int:
         if COVER_EPIGRAPH not in norm:
             print("ERROR: cover epigraph missing from rendered PDF text", file=sys.stderr)
             return 1
-        if "Apache-2.0" not in extracted or re.search(r"\bM" r"IT\b", extracted):
+        if "apache-2.0" not in extracted.lower() or re.search(r"\bM" r"IT\b", extracted):
             print("ERROR: invalid license marker in rendered PDF", file=sys.stderr)
             return 1
         if "\u2014" in extracted:
             print("ERROR: unexpected em dash in rendered PDF", file=sys.stderr)
             return 1
-        if "Zenodo" in extracted or "T E C H N I C A L" in extracted or "H Y P E R" in extracted or "A Q U A R I U S" in extracted:
+        if "zenodo" in extracted.lower() or "T E C H N I C A L" in extracted or "H Y P E R" in extracted or "A Q U A R I U S" in extracted:
             print("ERROR: forbidden Zenodo or spaced-letter tracking artifact in rendered PDF", file=sys.stderr)
             return 1
     pdf_bytes = tmp_pdf.read_bytes()

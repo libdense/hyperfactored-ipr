@@ -45,7 +45,7 @@
   background-color: #FFFFFF;
 
   @top-left {
-    content: "HYPERFACTORED-IPR";
+    content: "hyperfactor-ipr";
     font: 600 7.5pt "TeX Gyre Pagella", "P052", Palatino, Georgia, serif;
     letter-spacing: 0.05em;
     color: #645F55;
@@ -56,7 +56,7 @@
   }
 
   @top-right {
-    content: "Aquarius Lab  \00B7  Merlin Numa";
+    content: "aquarius lab  \00B7  merlin numa";
     font: italic 8pt "TeX Gyre Pagella", "P052", Palatino, Georgia, serif;
     color: #645F55;
     vertical-align: bottom;
@@ -66,7 +66,7 @@
   }
 
   @bottom-left {
-    content: "aquariuslab.org  \00B7  Apache-2.0";
+    content: "aquariuslab.org  \00B7  apache-2.0";
     font: 7.5pt "TeX Gyre Pagella", "P052", Palatino, Georgia, serif;
     letter-spacing: 0.04em;
     color: #7A7468;
@@ -182,8 +182,7 @@ body {
   margin: 0;
   font-size: 8.3pt;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
   text-align: center;
   color: var(--ink-3);
 }
@@ -203,7 +202,6 @@ body {
   line-height: 1.12;
   color: var(--ink);
   text-align: center;
-  text-transform: uppercase;
 }
 
 .cover-rule {
@@ -263,9 +261,8 @@ body {
   margin: 0 0 2pt;
   font-size: 12.8pt;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   text-align: center;
-  text-transform: uppercase;
   color: var(--ink);
 }
 
@@ -273,9 +270,8 @@ body {
   margin: 0;
   font-size: 9.1pt;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   text-align: center;
-  text-transform: uppercase;
   color: var(--ink-3);
 }
 
@@ -387,8 +383,7 @@ hr {
   color: var(--moss);
   font-size: 8pt;
   font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
   text-align: left;
 }
 
@@ -453,8 +448,7 @@ hr {
   padding: 0;
   border: 0;
   font-size: 9.5pt;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
   color: var(--moss);
 }
 
@@ -721,13 +715,12 @@ pre code {
   color: var(--accent);
   font-size: 8.6pt;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
-.callout-theorem::before { content: "Theorem"; }
-.callout-insight::before { content: "Key Structural Finding"; }
-.callout-boundary::before { content: "Scope Boundary"; }
+.callout-theorem::before { content: "theorem"; }
+.callout-insight::before { content: "key structural finding"; }
+.callout-boundary::before { content: "scope boundary"; }
 
 .callout-theorem[data-label]::before,
 .callout-insight[data-label]::before,

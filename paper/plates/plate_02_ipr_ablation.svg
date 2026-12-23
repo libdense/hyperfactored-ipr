@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
-<title>Plate II. Iterative Prehistory Repositioning (IPR) &amp; 10^256 Entropy Collapse</title>
-<desc>Left: the IPR loop. Right: bits collapsed by six ablations on the 850.41-bit oracle; the full method collapses 809.59 bits.</desc>
+<title>plate II. iterative prehistory repositioning (ipr) &amp; 10^256 Entropy Collapse</title>
+<desc>Left: the ipr loop. Right: bits collapsed by six ablations on the 850.41-bit oracle; the full method collapses 809.59 bits.</desc>
 <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
 <rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
 <rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
@@ -8,14 +8,14 @@
 <path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
-<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  SEARCH</text>
-<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE II</text>
-<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Iterative Prehistory Repositioning (IPR) &amp; 10<tspan dy="-0.42em" font-size="72%">256</tspan><tspan dy="0.3024em"> Entropy Collapse</tspan></text>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-ipr  &#183;  SEARCH</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">plate ii</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">iterative prehistory repositioning (ipr) &amp; 10<tspan dy="-0.42em" font-size="72%">256</tspan><tspan dy="0.3024em"> Entropy Collapse</tspan></text>
 <path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
 <path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
 <text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Forward and backward searches meet at a zero-message blackboard; a monotonic gate commits gains or unwinds bit-identically.</text>
 <path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
-<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE II</text>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">aquarius lab  &#183;  merlin numa  &#183;  plate ii</text>
 <rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
 <text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Bidirectional loop</text>
@@ -55,10 +55,10 @@
 <text x="252" y="363" font-size="12.2" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">commit gate</text>
 <text x="252" y="379" font-size="10.6" fill="#645F55" text-anchor="middle" xml:space="preserve">(0 regress + Brent)</text>
 <rect x="61" y="426" width="134" height="52" fill="#EFE9D9" stroke="#2F4F45" stroke-width="1.35" rx="2.5"/>
-<text x="128" y="448" font-size="12.4" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">Commit N2 delta</text>
+<text x="128" y="448" font-size="12.4" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">Commit n2 delta</text>
 <text x="128" y="466" font-size="11.2" fill="#2F4F45" text-anchor="middle" font-weight="700" xml:space="preserve">update quotas/box</text>
 <rect x="311" y="426" width="134" height="52" fill="#EFE9D9" stroke="#9E4238" stroke-width="1.35" rx="2.5"/>
-<text x="378" y="448" font-size="12.4" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">N5 XOR unwind</text>
+<text x="378" y="448" font-size="12.4" fill="#1C1A16" text-anchor="middle" font-weight="700" xml:space="preserve">n5 xor unwind</text>
 <text x="378" y="466" font-size="11.2" fill="#9E4238" text-anchor="middle" font-weight="700" xml:space="preserve">&#8804; 128 B (memcmp=0)</text>
 <path d="M128 423L124.5 415L131.5 415Z" fill="#2F4F45"/>
 <path d="M150 358L128 358L128 416" fill="none" stroke="#2F4F45" stroke-width="1.45"/>
@@ -70,7 +70,7 @@
 <path d="M128 478L128 493L50 493L50 146L252 146L252 177" fill="none" stroke="#645F55" stroke-width="1"/>
 <path d="M252 146L260 142.5L260 149.5Z" fill="#645F55"/>
 <path d="M378 478L378 493L454 493L454 146L259 146" fill="none" stroke="#645F55" stroke-width="1"/>
-<text x="455" y="136" font-size="11.2" fill="#645F55" text-anchor="end" font-style="italic" xml:space="preserve">returns to shared N4 anchor</text>
+<text x="455" y="136" font-size="11.2" fill="#645F55" text-anchor="end" font-style="italic" xml:space="preserve">returns to shared n4 anchor</text>
 <rect x="490" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
 <text x="505" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">Six ablations, bits collapsed</text>

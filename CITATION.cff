@@ -1,21 +1,22 @@
 cff-version: 1.2.0
-message: "If you use HyperFactored-IPR, libsoftdeck, SoftWarpDataLoader, Iterative Prehistory Repositioning (IPR), Shadow-Inverse IPR, Sheaf-IPR, or Merlin Tunnel/Funnel architectures in your research or software, please cite this release."
+message: "cite hyperfactor-ipr, libsoftdeck, softwarp-dataloader, iterative prehistory repositioning (ipr), shadow-inverse ipr, sheaf-ipr, or merlin tunnel/funnel architectures using this metadata."
 type: software
-title: "HyperFactored-IPR: Zero-RAM Bijective Virtual Addressing, Iterative Prehistory Repositioning, and Merlin Tunnels/Funnels Across Structured Search Spaces"
-abstract: "A zero-dependency, dual-compiled C11, CUDA, freestanding WebAssembly v1, and Python systems framework implementing bijective virtual addressing, priority-weighted sampling without replacement (libsoftdeck and SoftWarpDataLoader up to 10^30+ pairs), Iterative Prehistory Repositioning (IPR v2 asymmetric, multi-pole, causal splicing, RG-IPR multi-scale temporal pyramids, IPR-Proof backward theorem proving, and Shadow-Inverse v1-v3 non-invertible quotient prehistory beating Z3 4.8.12 by 791.74x), Merlin Tunnels and Funnels (including 343,205x O(changed) incremental sealing), compositional Sheaf-IPR (41.84 ns 256-module N5 branching), N3a Known-Bits Abstract-IPR (0.79 ns universal 2^64 safety proofs), L1d EqSat-IPR with congruence closure, 1,000,000-loop zero-token silicon auditing in 45.91 ms, 21,020-LOC verified multi-module code synthesis in 122.75 ms, 50.49 Gevals/s RTX 3070 throughput, autonomous repository self-healing, reversible joint code-and-weights co-evolution, and bare-silicon mathematical frontier breakthroughs. Ships 24 live-verified zero-sorry Lean 4.37.1 proof modules (339 theorem/lemma declarations) and cites 328 additional companion Lean 4.37.1 mathematical and superoptimization proofs."
+title: "hyperfactor-ipr: zero-ram bijective virtual addressing, iterative prehistory repositioning, and merlin tunnels/funnels across structured search spaces"
+abstract: "a zero-dependency, dual-compiled c11, cuda, freestanding webassembly v1, and python systems framework implementing bijective virtual addressing, priority-weighted sampling without replacement (libsoftdeck and softwarp-dataloader up to 10^30+ pairs), iterative prehistory repositioning (ipr v2 asymmetric, multi-pole, causal splicing, rg-ipr multi-scale temporal pyramids, ipr-proof backward theorem proving, and shadow-inverse v1-v3 non-invertible quotient prehistory beating z3 4.8.12 by 791.74x), merlin tunnels and funnels (including 343,205x o(changed) incremental sealing), compositional sheaf-ipr (41.84 ns 256-module n5 branching), n3a known-bits abstract-ipr (0.79 ns universal 2^64 safety proofs), l1d eqsat-ipr with congruence closure, 1,000,000-loop zero-token silicon auditing in 45.91 ms, 21,020-loc verified multi-module code synthesis in 122.75 ms, 50.49 gevals/s rtx 3070 throughput, autonomous repository self-healing, reversible joint code-and-weights co-evolution, and bare-silicon mathematical frontier breakthroughs. ships 24 live-verified zero-sorry lean 4.37.1 proof modules (339 theorem/lemma declarations) and cites 328 additional companion lean 4.37.1 mathematical and superoptimization proofs."
 authors:
-  - name: "Aquarius Lab"
+  - name: "aquarius lab"
     website: "https://aquariuslab.org/"
-  - family-names: "Numa"
-    given-names: "Merlin"
-    affiliation: "Aquarius Lab"
+  - family-names: "numa"
+    given-names: "merlin"
+    affiliation: "aquarius lab"
     alias: "@merlin_numa"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-22"
 license: Apache-2.0
 url: "https://aquariuslab.org/"
-repository-code: "https://github.com/colonytech/hyperfactored-ipr"
+repository-code: "https://github.com/libdense/hyperfactored-ipr"
 keywords:
+  - hyperfactor-ipr
   - bijective addressing
   - weighted sampling without replacement
   - iterative prehistory repositioning
@@ -25,20 +26,20 @@ keywords:
   - equality saturation
   - reversible computing
   - formal verification
-  - Lean 4
-  - CUDA
-  - WebAssembly
+  - lean 4
+  - cuda
+  - webassembly
   - program synthesis
   - multi-fidelity optimization
 preferred-citation:
   type: report
-  title: "HyperFactored-IPR: Zero-RAM Bijective Virtual Addressing, Iterative Prehistory Repositioning, and Merlin Tunnels/Funnels Across Structured Search Spaces"
+  title: "hyperfactor-ipr: zero-ram bijective virtual addressing, iterative prehistory repositioning, and merlin tunnels/funnels across structured search spaces"
   authors:
-    - name: "Aquarius Lab"
-    - family-names: "Numa"
-      given-names: "Merlin"
-      affiliation: "Aquarius Lab"
+    - name: "aquarius lab"
+    - family-names: "numa"
+      given-names: "merlin"
+      affiliation: "aquarius lab"
   year: 2026
   institution:
-    name: "Aquarius Lab"
-  notes: "Preprint and reproducible software archive prepared for Zenodo publication (see paper/HYPERFACTORED_IPR_PREPRINT.md and paper/HyperFactored_IPR_Preprint_v1.0.0.pdf)."
+    name: "aquarius lab"
+  notes: "preprint and reproducible software archive prepared for zenodo publication (see paper/HYPERFACTORED_IPR_PREPRINT.md and paper/hyperfactor_ipr_preprint_v1.0.1.pdf)."

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>HyperFactored-IPR</title>
-  <desc>HyperFactored-IPR geometric mark. Three nested strata of an isometric diamond encode the L0/L1/L2 cache hierarchy over one shared base. Two symmetric counter-propagating Feistel arcs descend forward (t &gt;= 0) and ascend backward (t &lt; 0) to meet on the equatorial invariant axis at the central involutory N5 octahedron, invariant under both horizontal and vertical reflections.</desc>
+  <title>hyperfactor-ipr</title>
+  <desc>hyperfactor-ipr geometric mark. three nested strata of an isometric diamond encode the l0/l1/l2 cache hierarchy over one shared base. two symmetric counter-propagating feistel arcs descend forward (t &gt;= 0) and ascend backward (t &lt; 0) to meet on the equatorial invariant axis at the central involutory n5 octahedron, invariant under both horizontal and vertical reflections.</desc>
   <g fill="none" stroke="#000000" stroke-linecap="square" stroke-linejoin="miter">
     <polygon points="256,48 446,256 256,464 66,256" stroke-width="18"/>
     <polygon points="256,118 382,256 256,394 130,256" stroke-width="10"/>

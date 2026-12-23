@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" font-family="'TeX Gyre Pagella','P052','Palatino Linotype',Palatino,Georgia,'Liberation Serif',serif">
-<title>Plate VIII. N1 vs N2 Nesting Density &amp; Cross-Domain Companion Ecosystem</title>
-<desc>Left: deterministic N1 byte-in-byte exponential memory overhead versus N2 copy-on-write overlay density at 256 branches. Right: five verified companion production domains.</desc>
+<title>plate VIII. n1 vs n2 nesting density &amp; cross-domain companion ecosystem</title>
+<desc>Left: deterministic n1 byte-in-byte exponential memory overhead versus n2 copy-on-write overlay density at 256 branches. Right: five verified companion production domains.</desc>
 <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
 <rect x="8" y="8" width="944" height="544" fill="#EFE9D9" stroke="#292720" stroke-width="1.25"/>
 <rect x="13" y="13" width="934" height="534" fill="none" stroke="#7D6A3E" stroke-width="0.55"/>
@@ -8,17 +8,17 @@
 <path d="M947 25L947 13M947 13L935 13" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M13 535L13 547M13 547L25 547" fill="none" stroke="#292720" stroke-width="1.4"/>
 <path d="M947 535L947 547M947 547L935 547" fill="none" stroke="#292720" stroke-width="1.4"/>
-<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">HYPERFACTORED-IPR  &#183;  DENSITY AND ECOSYSTEM</text>
-<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">PLATE VIII</text>
-<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">N1 vs N2 Nesting Density &amp; Cross-Domain Companion Ecosystem</text>
+<text x="34" y="39" font-size="11.2" fill="#2F4F45" font-weight="700" letter-spacing="0.7" xml:space="preserve">hyperfactor-ipr  &#183;  density and ecosystem</text>
+<text x="926" y="39" font-size="11.2" fill="#7D6A3E" text-anchor="end" font-weight="700" letter-spacing="0.7" xml:space="preserve">plate viii</text>
+<text x="34" y="66" font-size="20.5" fill="#1C1A16" font-weight="700" xml:space="preserve">n1 vs n2 nesting density &amp; cross-domain companion ecosystem</text>
 <path d="M34 77L926 77" fill="none" stroke="#292720" stroke-width="0.75"/>
 <path d="M34 79.5L926 79.5" fill="none" stroke="#AFA58E" stroke-width="0.45"/>
-<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Sparse N2 overlays avoid exponential (16/7)^d N1 blowup (204.5x denser at 256 branches) and generalize across five verified domains.</text>
+<text x="34" y="98" font-size="13.2" fill="#3A362C" font-style="italic" xml:space="preserve">Sparse n2 overlays avoid exponential (16/7)^d n1 blowup (204.5x denser at 256 branches) and generalize across five verified domains.</text>
 <path d="M34 515L926 515" fill="none" stroke="#C6BEAA" stroke-width="0.5"/>
-<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">AQUARIUS LAB  &#183;  MERLIN NUMA  &#183;  PLATE VIII</text>
+<text x="480" y="533" font-size="10.8" fill="#645F55" text-anchor="middle" font-weight="600" letter-spacing="0.6" xml:space="preserve">aquarius lab  &#183;  merlin numa  &#183;  plate viii</text>
 <rect x="34" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M34 114L470 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
-<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">N1 exponential blowup vs N2 overlay factor</text>
+<text x="49" y="136" font-size="13.5" fill="#1C1A16" font-weight="700" xml:space="preserve">n1 exponential blowup vs n2 overlay factor</text>
 <path d="M132 166L132 376" fill="none" stroke="#292720" stroke-width="1"/>
 <text x="132" y="392" font-size="10.8" fill="#645F55" text-anchor="middle" xml:space="preserve">0&#215;</text>
 <path d="M181 166L181 376" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
@@ -30,25 +30,25 @@
 <path d="M377 166L377 376" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
 <path d="M426 166L426 376" fill="none" stroke="#D4CCB7" stroke-width="0.7"/>
 <text x="426" y="392" font-size="10.8" fill="#645F55" text-anchor="middle" xml:space="preserve">30&#215;</text>
-<text x="279" y="411" font-size="11" fill="#292720" text-anchor="middle" xml:space="preserve">Memory expansion factor relative to immutable N4 slab</text>
-<text x="124" y="193" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">N1 (d=1)</text>
+<text x="279" y="411" font-size="11" fill="#292720" text-anchor="middle" xml:space="preserve">Memory expansion factor relative to immutable n4 slab</text>
+<text x="124" y="193" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">n1 (d=1)</text>
 <path d="M132 179h19.9q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-19.9z" fill="#9E4238"/>
 <text x="162.4" y="193" font-size="11.4" fill="#9E4238" font-weight="700" xml:space="preserve">2.286&#215;</text>
-<text x="124" y="231" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">N1 (d=2)</text>
+<text x="124" y="231" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">n1 (d=2)</text>
 <path d="M132 217h48.7q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-48.7z" fill="#9E4238"/>
 <text x="191.2" y="231" font-size="11.4" fill="#9E4238" font-weight="700" xml:space="preserve">5.225&#215;</text>
-<text x="124" y="269" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">N1 (d=3)</text>
+<text x="124" y="269" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">n1 (d=3)</text>
 <path d="M132 255h114.51q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-114.51z" fill="#9E4238"/>
 <text x="257.01" y="269" font-size="11.4" fill="#9E4238" font-weight="700" xml:space="preserve">11.94&#215;</text>
-<text x="124" y="307" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">N1 (d=4)</text>
+<text x="124" y="307" font-size="11.6" fill="#1C1A16" text-anchor="end" xml:space="preserve">n1 (d=4)</text>
 <path d="M132 293h265q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-265z" fill="#9E4238"/>
 <text x="407.5" y="307" font-size="11.4" fill="#9E4238" font-weight="700" xml:space="preserve">27.30&#215;</text>
-<text x="124" y="345" font-size="11.6" fill="#1C1A16" text-anchor="end" font-weight="700" xml:space="preserve">N2 (256 br)</text>
+<text x="124" y="345" font-size="11.6" fill="#1C1A16" text-anchor="end" font-weight="700" xml:space="preserve">n2 (256 br)</text>
 <path d="M132 331h9.77q2.5 0 2.5 2.5v15q0 2.5 -2.5 2.5h-9.77z" fill="#2F4F45"/>
 <text x="152.27" y="345" font-size="11.4" fill="#2F4F45" font-weight="700" xml:space="preserve">1.252&#215; (204.5x denser)</text>
 <rect x="48" y="424" width="408" height="70" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.7" rx="2"/>
-<text x="252" y="444" font-size="11.4" fill="#9E4238" text-anchor="middle" font-weight="700" xml:space="preserve">Why N1 is forbidden: pigeonhole nesting grows as (16/7)^d</text>
-<text x="252" y="463" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">N2 sparse overlays + &lt;=128 B N5 XOR WAL keep 256+ live branches</text>
+<text x="252" y="444" font-size="11.4" fill="#9E4238" text-anchor="middle" font-weight="700" xml:space="preserve">Why n1 is forbidden: pigeonhole nesting grows as (16/7)^d</text>
+<text x="252" y="463" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">n2 sparse overlays + &lt;=128 B n5 xor WAL keep 256+ live branches</text>
 <text x="252" y="480" font-size="10.9" fill="#292720" text-anchor="middle" xml:space="preserve">at 1.252x total memory inside L1/L2 cache with bit-exact rewind.</text>
 <rect x="490" y="114" width="436" height="390" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.85" rx="2"/>
 <path d="M490 114L926 114" fill="none" stroke="#7D6A3E" stroke-width="1.4"/>
@@ -59,18 +59,18 @@
 <text x="518" y="201" font-size="10.4" fill="#292720" xml:space="preserve">28 Andrews-Curtis families (8,959/8,967); 102 Miller-Schupp; TC=7 Keccak/Ascon</text>
 <rect x="504" y="226" width="408" height="56" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="226" width="5" height="56" fill="#2B5591"/>
-<text x="518" y="247" font-size="12.2" fill="#1C1A16" font-weight="700" xml:space="preserve">GFMC Quantum Physics</text>
-<text x="518" y="267" font-size="10.4" fill="#292720" xml:space="preserve">2.97-4.43x full GFMC speedup; &gt;587x GPU formula-chunk; 9.30B active agents/s</text>
+<text x="518" y="247" font-size="12.2" fill="#1C1A16" font-weight="700" xml:space="preserve">gfmc Quantum Physics</text>
+<text x="518" y="267" font-size="10.4" fill="#292720" xml:space="preserve">2.97-4.43x full gfmc speedup; &gt;587x gpu formula-chunk; 9.30B active agents/s</text>
 <rect x="504" y="292" width="408" height="56" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="292" width="5" height="56" fill="#2F4F45"/>
 <text x="518" y="313" font-size="12.2" fill="#1C1A16" font-weight="700" xml:space="preserve">Codec Foundry (IR16)</text>
 <text x="518" y="333" font-size="10.4" fill="#292720" xml:space="preserve">-47.1% to -76.2% held-out cuts; 0.86 ns O(1) tiles; 6.38 Gevals/s; NC-COMP-1 honest</text>
 <rect x="504" y="358" width="408" height="56" fill="#F8F4EA" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="358" width="5" height="56" fill="#2B5591"/>
-<text x="518" y="379" font-size="12.2" fill="#1C1A16" font-weight="700" xml:space="preserve">HoloGlyph-64 Optical</text>
-<text x="518" y="399" font-size="10.4" fill="#292720" xml:space="preserve">87.51% Fejes Toth packing; 3.0 px blur; 128/128 tamper; 16 Lean 4.37.1 theorems</text>
+<text x="518" y="379" font-size="12.2" fill="#1C1A16" font-weight="700" xml:space="preserve">hologlyph-64 Optical</text>
+<text x="518" y="399" font-size="10.4" fill="#292720" xml:space="preserve">87.51% Fejes Toth packing; 3.0 px blur; 128/128 tamper; 16 lean 4.37.1 theorems</text>
 <rect x="504" y="424" width="408" height="56" fill="#EFE9D9" stroke="#AFA58E" stroke-width="0.65" rx="2"/>
 <rect x="504" y="424" width="5" height="56" fill="#2F4F45"/>
 <text x="518" y="445" font-size="12.2" fill="#1C1A16" font-weight="700" xml:space="preserve">MoE / Genomics Scale</text>
-<text x="518" y="465" font-size="10.4" fill="#292720" xml:space="preserve">&gt;1,000x cold-expert I/O cut; 5.89 Gbp/s genomics in 18 MiB RAM; 552.4x RCU obs</text>
+<text x="518" y="465" font-size="10.4" fill="#292720" xml:space="preserve">&gt;1,000x cold-expert I/O cut; 5.89 Gbp/s genomics in 18 MiB ram; 552.4x RCU obs</text>
 </svg>

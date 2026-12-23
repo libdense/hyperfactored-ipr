@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the eight seamlessly integrated Dense-Plates vector plates for the
-HyperFactored-IPR preprint.
+hyperfactor-ipr preprint.
 
 Usage: python3 generate_preprint_plates.py [output_directory]
 
@@ -88,7 +88,7 @@ class Plate:
         self.head = (
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" '
             'width="960" height="560" role="img" font-family="%s">\n'
-            "<title>Plate %s. %s</title>\n<desc>%s</desc>"
+            "<title>plate %s. %s</title>\n<desc>%s</desc>"
             % (SERIF, numeral, escape(plain), escape(desc)))
         # Seamless page-ground outer field
         self.rect(0, 0, WIDTH, HEIGHT, SURFACE)
@@ -105,7 +105,7 @@ class Plate:
                 num(cx), num(cy), num(cx + dx), num(cy)), INK_2, 1.4)
         # Plate header
         self.text(LEFT, 39, kicker, 11.2, MOSS, weight=700, spacing=0.7)
-        self.text(RIGHT, 39, "PLATE %s" % numeral, 11.2, UMBER, "end",
+        self.text(RIGHT, 39, "plate %s" % numeral.lower(), 11.2, UMBER, "end",
                   weight=700, spacing=0.7)
         self.text(LEFT, 66, title, 20.5, INK, weight=700)
         self.line(LEFT, 77, RIGHT, 77, INK_2, 0.75)
@@ -114,8 +114,8 @@ class Plate:
         # Subtle archival footer
         self.line(LEFT, 515, RIGHT, 515, SAND, 0.5)
         self.text(WIDTH / 2, 533,
-                  "AQUARIUS LAB  %s  MERLIN NUMA  %s  PLATE %s"
-                  % (DOT, DOT, numeral),
+                  "aquarius lab  %s  merlin numa  %s  plate %s"
+                  % (DOT, DOT, numeral.lower()),
                   10.8, MUTED, "middle", weight=600, spacing=0.6)
 
     def add(self, markup):
@@ -226,12 +226,12 @@ class Plate:
 
 
 # ---------------------------------------------------------------- PLATE I
-PYRAMID = [
+PYramID = [
     ("L0", "16.0 KiB L1d", ["16,384 sector bytes"], 118, 158, 8, 4),
     ("L1", "1.00 MiB L2", ["1,048,576 sub-sectors", "and dirty cones"],
      160, 272, 16, 8),
-    ("L2", "128 B registers", ["k_active %s 16" % LE, "sparse N2 window",
-                               "+ N3a vacuum skip"], 202, 386, 24, 8),
+    ("L2", "128 B registers", ["k_active %s 16" % LE, "sparse n2 window",
+                               "+ n3a vacuum skip"], 202, 386, 24, 8),
 ]
 SLAB_H, SLAB_SKEW = 60, 26
 SPARSE_CELLS = [(3, 1), (4, 1), (8, 2), (9, 2), (9, 3), (10, 3), (13, 4),
@@ -297,12 +297,12 @@ def draw_slab(p, cx, spec, hot, sparse):
 
 def plate_hierarchy():
     p = Plate(
-        "I", "HYPERFACTORED-IPR  %s  ADDRESSING" % DOT,
-        "Bijective Virtual Addressing & 3-Level Heat-Map Pyramid",
+        "I", "HYPERFACTORED-ipr  %s  ADDRESSING" % DOT,
+        "bijective virtual addressing & 3-level heat-map pyramid",
         "Each draw index maps bijectively to one address, refines through three "
         "memory tiers, and reads one shared master slab.",
-        "Left to right: linear draw index through SoftDeck and SoftWarp, a "
-        "three-level heat-map pyramid, and the N4 master slab with N5 undo.")
+        "Left to right: linear draw index through softdeck and softwarp, a "
+        "three-level heat-map pyramid, and the n4 master slab with n5 undo.")
 
     # Left Panel: Address source
     x1, x2 = 34, 226
@@ -322,7 +322,7 @@ def plate_hierarchy():
     for x in xs:
         p.circle(x, 211, 3.2, PANEL, BLUE, 1.3)
         p.circle(x, 279, 3.2, BLUE)
-    p.text(mid, 311, "SoftDeck / SoftWarp", 14.5, INK, "middle", 700)
+    p.text(mid, 311, "softdeck / softwarp", 14.5, INK, "middle", 700)
     p.text(mid, 330, "9.12 KiB L1d (9,336 B)", 12.2, BLUE, "middle", 700)
     p.line(x1 + 15, 344, x2 - 15, 344, SAND_DEEP, 0.6)
     facts = [("0", "dups"), ("0*", "retries"), (GE + " 5%", "global floor")]
@@ -341,7 +341,7 @@ def plate_hierarchy():
     p.panel(x1, x2, "3-level heat-map pyramid")
     hot_cells = [(5, 1), (10, 4), (9, 2)]
     corners = []
-    for i, spec in enumerate(PYRAMID):
+    for i, spec in enumerate(PYramID):
         if corners:
             width, top = spec[3], spec[4]
             left = slab_point(cx, top, width, 0, 0)
@@ -354,14 +354,14 @@ def plate_hierarchy():
             p.line(corners[2][0], corners[2][1], right[0], right[1], OCHRE,
                    0.95, "3 3")
         corners = draw_slab(p, cx, spec, hot_cells[i], i == 2)
-    for name, size, details, _, top, _, _ in PYRAMID:
+    for name, size, details, _, top, _, _ in PYramID:
         y = top + 14
         p.rect(506, y - 13, 28, 18, PANEL_ALT, UMBER, 0.65, rx=2)
         p.text(520, y, name, 12.5, INK, "middle", 700)
         p.text(542, y, size, 13, UMBER, weight=700)
         for k, detail in enumerate(details):
             p.text(508, y + 20 + k * 17, detail, 12.6, INK_2)
-    p.text(x1 + 15, 485, "Schematic slabs, synthetic heat, and N4 tiers.",
+    p.text(x1 + 15, 485, "Schematic slabs, synthetic heat, and n4 tiers.",
            11.8, MUTED, style="italic")
 
     # Right Panel: Shared state
@@ -369,7 +369,7 @@ def plate_hierarchy():
     mid = (x1 + x2) / 2
     p.panel(x1, x2, "Shared state")
     p.rect(x1 + 12, 152, 208, 190, FIELD, BLUE, 1.15, rx=2)
-    p.text(mid, 175, "N4 master slab", 14.5, INK, "middle", 700)
+    p.text(mid, 175, "n4 master slab", 14.5, INK, "middle", 700)
     p.text(mid, 193, "shared, immutable", 12.5, INK_3, "middle",
            style="italic")
     steps = [("128 KiB", 14), ("11.92 MiB", 34), ("119.2 MiB", 62)]
@@ -384,7 +384,7 @@ def plate_hierarchy():
     p.arrow([(mid, 345), (mid, 395)], INK_2, 1.35, both=True)
     p.text(mid + 12, 374, "paired", 12.5, INK_3, style="italic")
     p.rect(x1 + 12, 398, 208, 92, FIELD, MOSS, 1.15, rx=2)
-    p.text(mid, 422, "Sparse N5 XOR undo", 14.2, INK, "middle", 700)
+    p.text(mid, 422, "Sparse n5 xor undo", 14.2, INK, "middle", 700)
     p.text(mid, 444, LE + " 128 B delta log", 13.2, MOSS, "middle", 700)
     p.text(mid, 469, "memcmp == 0", 12.6, INK_2, "middle", mono=True)
 
@@ -407,11 +407,11 @@ ABLATIONS = [
 
 def plate_ipr():
     p = Plate(
-        "II", "HYPERFACTORED-IPR  %s  SEARCH" % DOT,
-        "Iterative Prehistory Repositioning (IPR) & 10^{256} Entropy Collapse",
+        "II", "HYPERFACTORED-ipr  %s  SEARCH" % DOT,
+        "iterative prehistory repositioning (ipr) & 10^{256} Entropy Collapse",
         "Forward and backward searches meet at a zero-message blackboard; "
         "a monotonic gate commits gains or unwinds bit-identically.",
-        "Left: the IPR loop. Right: bits collapsed by six ablations on the "
+        "Left: the ipr loop. Right: bits collapsed by six ablations on the "
         "850.41-bit oracle; the full method collapses 809.59 bits.")
 
     x1, x2 = HALF_L
@@ -470,8 +470,8 @@ def plate_ipr():
 
     left_box, right_box = 128, 378
     for box_x, color, lines in (
-            (left_box, MOSS, ("Commit N2 delta", "update quotas/box")),
-            (right_box, RUST, ("N5 XOR unwind", LE + " 128 B (memcmp=0)"))):
+            (left_box, MOSS, ("Commit n2 delta", "update quotas/box")),
+            (right_box, RUST, ("n5 xor unwind", LE + " 128 B (memcmp=0)"))):
         p.rect(box_x - 67, 426, 134, 52, FIELD, color, 1.35, rx=2.5)
         p.text(box_x, 448, lines[0], 12.4, INK, "middle", 700)
         p.text(box_x, 466, lines[1], 11.2, color, "middle", 700)
@@ -482,12 +482,12 @@ def plate_ipr():
     p.text(left_box + 8, 406, "accept", 11.8, MOSS, style="italic")
     p.text(right_box - 8, 406, "reject / regress", 11.8, RUST, "end",
            style="italic")
-    # Return paths to shared N4 anchor cycle
+    # Return paths to shared n4 anchor cycle
     p.arrow([(left_box, 478), (left_box, 493), (50, 493), (50, 146),
              (mid, 146), (mid, 184)], MUTED, 1.0)
     p.arrow([(right_box, 478), (right_box, 493), (454, 493), (454, 146),
              (mid, 146)], MUTED, 1.0)
-    p.text(x2 - 15, BODY_TOP + 22, "returns to shared N4 anchor", 11.2, MUTED,
+    p.text(x2 - 15, BODY_TOP + 22, "returns to shared n4 anchor", 11.2, MUTED,
            "end", style="italic")
 
     # Right Panel: Six ablations
@@ -538,16 +538,16 @@ def plate_ipr():
 # -------------------------------------------------------------- PLATE III
 SCOUTS = [16, 64, 256, 1024]
 FUNNEL_SERIES = [
-    ("0.97", "N4 slab proxy", MOSS, [4.70, 10.59, 18.27, 25.64], -11),
+    ("0.97", "n4 slab proxy", MOSS, [4.70, 10.59, 18.27, 25.64], -11),
     ("0.92", "low-precision proxy", BLUE, [3.02, 5.71, 9.18, 11.35], 20),
 ]
 TUNNELS = [
-    ("T-N4 coarse stratum", 1.98, "1.98", "2,072 B vs 4 KiB", BLUE),
-    ("N3a vacuum skip (GPU)", 5.60, "5.60", "90% vacuum", OCHRE),
-    ("N3a vacuum skip (CPU)", 10.32, "10.32", "89.8% vac + L1d", OCHRE),
-    ("T-N2 sparse XOR", 468.11, "468.11", "280 B vs 128 KiB", BLUE),
+    ("t-n4 coarse stratum", 1.98, "1.98", "2,072 B vs 4 KiB", BLUE),
+    ("n3a vacuum skip (gpu)", 5.60, "5.60", "90% vacuum", OCHRE),
+    ("n3a vacuum skip (cpu)", 10.32, "10.32", "89.8% vac + L1d", OCHRE),
+    ("t-n2 sparse xor", 468.11, "468.11", "280 B vs 128 KiB", BLUE),
     ("Scalar D2H tunnel", 2048, "2,048", "16 B vs 32 KiB", BLUE),
-    ("HWM1 10M stream", 113636, "113,636", "1,408 B vs 160 MB", BLUE),
+    ("hwm1 10M stream", 113636, "113,636", "1,408 B vs 160 MB", BLUE),
 ]
 
 
@@ -561,14 +561,14 @@ def log_axis(p, ax, aw, top, bottom, lo, hi):
 
 def plate_merlin():
     p = Plate(
-        "IV", "HYPERFACTORED-IPR  %s  VERIFICATION AND TRANSPORT" % DOT,
-        "Merlin Funnel Observed Stopping & Merlin Tunnel Transport",
+        "IV", "hyperfactor-ipr  %s  verification and transport" % DOT,
+        "merlin funnel observed stopping & merlin tunnel transport",
         "Modeled FLOP savings grow across tested Tier-3 scout counts; "
-        "Merlin Tunnels cut wire bytes and N3a skips inactive tiles.",
+        "merlin tunnels cut wire bytes and n3a skips inactive tiles.",
         "Left: modeled speedup versus full exact verification for two proxy "
-        "correlations. Right: byte cuts and N3a elapsed-time speedups on a log10 axis.")
+        "correlations. Right: byte cuts and n3a elapsed-time speedups on a log10 axis.")
 
-    # Left Panel: Merlin Funnel speedup curves
+    # Left Panel: merlin funnel speedup curves
     x1, x2 = HALF_L
     p.panel(x1, x2, "Funnel speedup vs full exact verification")
     left, right, top, bottom = 82, 438, 206, 424
@@ -612,14 +612,14 @@ def plate_merlin():
            "miss %s 0.010 (8 shown; 12/12 full grid); %s 20%% Tier-3 reserve"
            % (LE, GE), 11.2, MOSS, "middle", weight=600, style="italic")
 
-    # Right Panel: Merlin Tunnel byte cuts & N3a elapsed-time speedups
+    # Right Panel: merlin tunnel byte cuts & n3a elapsed-time speedups
     x1, x2 = HALF_R
     p.panel(x1, x2, "Byte cuts and timed speedups, log10")
     ax, aw, top, bottom = x1 + 16, 396, 184, 474
     p.rect(ax, 154, 11, 11, BLUE, rx=1.5)
-    p.text(ax + 17, 164, "Merlin Tunnel bytes cut", 11.8, INK_2)
+    p.text(ax + 17, 164, "merlin tunnel bytes cut", 11.8, INK_2)
     p.rect(ax + 206, 154, 11, 11, OCHRE, rx=1.5)
-    p.text(ax + 223, 164, "N3a elapsed-time speedup", 11.8, INK_2)
+    p.text(ax + 223, 164, "n3a elapsed-time speedup", 11.8, INK_2)
     scale = log_axis(p, ax, aw, top, bottom, 0, 6)
     for i, (name, factor, shown, detail, color) in enumerate(TUNNELS):
         y = 187 + i * 47.8
@@ -643,7 +643,7 @@ ARMS = [
 ]
 THROUGHPUT = [
     ("Fused Pyramid Graph", 181.80),
-    ("GPU Merlin Funnel", 65.39),
+    ("gpu merlin funnel", 65.39),
     ("Self-Healing (11.92 MiB)", 7.95),
     ("Joint Co-Evolve (119.2 MiB)", 5.10),
     ("Unified 4-Stage (receipt)", 3.58),
@@ -652,12 +652,12 @@ THROUGHPUT = [
 
 def plate_silicon():
     p = Plate(
-        "V", "HYPERFACTORED-IPR  %s  CO-EVOLUTION AND THROUGHPUT" % DOT,
+        "V", "hyperfactor-ipr  %s  co-evolution and throughput" % DOT,
         "Joint Code+Weights Co-Evolution & Bare-Silicon Throughput",
         "In this 3-way A/B, joint optimization gives the lowest held-out MAE "
-        "and highest 1-rect hypervolume; GPU rates measured on RTX 3070.",
+        "and highest 1-rect hypervolume; gpu rates measured on rtx 3070.",
         "Left: held-out Q8 MAE and 1-rectangle Pareto hypervolume for three arms. Right: "
-        "RTX 3070 measured throughput across five benchmarks on a log10 axis.")
+        "rtx 3070 measured throughput across five benchmarks on a log10 axis.")
 
     # Left Panel: Controlled 3-way A/B
     x1, x2 = HALF_L
@@ -698,11 +698,11 @@ def plate_silicon():
     p.path("M%s 460l6 7l12 -15" % num(ax + 18), MOSS, 2.3)
     p.text(ax + 48, 456, "0 anchor drift (192/192 exact)", 12.6, MOSS,
            weight=700)
-    p.text(ax + 48, 474, "0 RevAct inv errs", 12.6, MOSS, weight=700)
+    p.text(ax + 48, 474, "0 revact inv errs", 12.6, MOSS, weight=700)
 
-    # Right Panel: RTX 3070 throughput
+    # Right Panel: rtx 3070 throughput
     x1, x2 = HALF_R
-    p.panel(x1, x2, "RTX 3070 (sm_86) throughput")
+    p.panel(x1, x2, "rtx 3070 (sm_86) throughput")
     p.text(x2 - 15, BODY_TOP + 22, "Gevals/s, log10", 11.6, MUTED, "end",
            style="italic")
     ax, aw, top, bottom = x1 + 16, 396, 160, 420
@@ -717,47 +717,47 @@ def plate_silicon():
     p.line(ax, top, ax, bottom, INK_2, 1.05)
     p.rect(ax, 448, aw, 42, FIELD, SAND_DEEP, 0.7, rx=2)
     mid = (x1 + x2) / 2
-    p.text(mid, 466, "0 FMA  |  0 libm  |  0 sm_75 LDGSTS", 12.0, INK_2,
+    p.text(mid, 466, "0 fma  |  0 libm  |  0 sm_75 ldgsts", 12.0, INK_2,
            "middle", weight=600)
-    p.text(mid, 483, "4-way GPU/CPU parity verified in receipts", 11.6, MUTED,
+    p.text(mid, 483, "4-way gpu/cpu parity verified in receipts", 11.6, MUTED,
            "middle", style="italic")
     return p
 
 
 # ---------------------------------------------------------------- PLATE V
 NEST_N1 = [
-    ("N1 (d=1)", 2.286, RUST),
-    ("N1 (d=2)", 5.225, RUST),
-    ("N1 (d=3)", 11.94, RUST),
-    ("N1 (d=4)", 27.296, RUST),
-    ("N2 (256 br)", 1.252, MOSS),
+    ("n1 (d=1)", 2.286, RUST),
+    ("n1 (d=2)", 5.225, RUST),
+    ("n1 (d=3)", 11.94, RUST),
+    ("n1 (d=4)", 27.296, RUST),
+    ("n2 (256 br)", 1.252, MOSS),
 ]
 COMPANION_BADGES = [
     ("Pure Mathematics",
      "28 Andrews-Curtis families (8,959/8,967); 102 Miller-Schupp; TC=7 Keccak/Ascon"),
-    ("GFMC Quantum Physics",
-     "2.97-4.43x full GFMC speedup; >587x GPU formula-chunk; 9.30B active agents/s"),
+    ("gfmc Quantum Physics",
+     "2.97-4.43x full gfmc speedup; >587x gpu formula-chunk; 9.30B active agents/s"),
     ("Codec Foundry (IR16)",
      "-47.1% to -76.2% held-out cuts; 0.86 ns O(1) tiles; 6.38 Gevals/s; NC-COMP-1 honest"),
-    ("HoloGlyph-64 Optical",
-     "87.51% Fejes Toth packing; 3.0 px blur; 128/128 tamper; 16 Lean 4.37.1 theorems"),
+    ("hologlyph-64 Optical",
+     "87.51% Fejes Toth packing; 3.0 px blur; 128/128 tamper; 16 lean 4.37.1 theorems"),
     ("MoE / Genomics Scale",
-     ">1,000x cold-expert I/O cut; 5.89 Gbp/s genomics in 18 MiB RAM; 552.4x RCU obs"),
+     ">1,000x cold-expert I/O cut; 5.89 Gbp/s genomics in 18 MiB ram; 552.4x RCU obs"),
 ]
 
 
 def plate_cross_domain():
     p = Plate(
-        "VIII", "HYPERFACTORED-IPR  %s  DENSITY AND ECOSYSTEM" % DOT,
-        "N1 vs N2 Nesting Density & Cross-Domain Companion Ecosystem",
-        "Sparse N2 overlays avoid exponential (16/7)^d N1 blowup (204.5x denser at 256 branches) "
+        "VIII", "hyperfactor-ipr  %s  density and ecosystem" % DOT,
+        "n1 vs n2 nesting density & cross-domain companion ecosystem",
+        "Sparse n2 overlays avoid exponential (16/7)^d n1 blowup (204.5x denser at 256 branches) "
         "and generalize across five verified domains.",
-        "Left: deterministic N1 byte-in-byte exponential memory overhead versus N2 copy-on-write "
+        "Left: deterministic n1 byte-in-byte exponential memory overhead versus n2 copy-on-write "
         "overlay density at 256 branches. Right: five verified companion production domains.")
 
-    # Left Panel: N1 Exponential Blowup vs N2 Sparse Copy-on-Write Density
+    # Left Panel: n1 Exponential Blowup vs n2 Sparse Copy-on-Write Density
     x1, x2 = HALF_L
-    p.panel(x1, x2, "N1 exponential blowup vs N2 overlay factor")
+    p.panel(x1, x2, "n1 exponential blowup vs n2 overlay factor")
     ax, aw = x1 + 98, 294
     top_n, bot_n = 166, 376
     for tick in (0, 5, 10, 15, 20, 25, 30):
@@ -765,7 +765,7 @@ def plate_cross_domain():
         p.line(x, top_n, x, bot_n, GRID if tick else INK_2, 1.0 if tick == 0 else 0.7)
         if tick % 10 == 0:
             p.text(x, bot_n + 16, "%d%s" % (tick, TIMES), 10.8, MUTED, "middle")
-    p.text(ax + aw / 2, bot_n + 35, "Memory expansion factor relative to immutable N4 slab",
+    p.text(ax + aw / 2, bot_n + 35, "Memory expansion factor relative to immutable n4 slab",
            11.0, INK_2, "middle")
 
     for i, (lbl, val, col) in enumerate(NEST_N1):
@@ -782,10 +782,10 @@ def plate_cross_domain():
     # Analytical summary callout inside left panel
     p.rect(x1 + 14, 424, x2 - x1 - 28, 70, FIELD, SAND_DEEP, 0.7, rx=2)
     p.text((x1 + x2) / 2, 444,
-           "Why N1 is forbidden: pigeonhole nesting grows as (16/7)^d",
+           "Why n1 is forbidden: pigeonhole nesting grows as (16/7)^d",
            11.4, RUST, "middle", weight=700)
     p.text((x1 + x2) / 2, 463,
-           "N2 sparse overlays + <=128 B N5 XOR WAL keep 256+ live branches",
+           "n2 sparse overlays + <=128 B n5 xor WAL keep 256+ live branches",
            10.9, INK_2, "middle")
     p.text((x1 + x2) / 2, 480,
            "at 1.252x total memory inside L1/L2 cache with bit-exact rewind.",
@@ -805,18 +805,18 @@ def plate_cross_domain():
 
 
 # --------------------------------------------------------------- PLATE VI
-IPR_V2_COLLAPSE = [
-    ("Asymmetric IPR v2 (vs 2-way)", 524288.0, "524,288", "b_f=16, b_b=4", BLUE, False),
-    ("IPR-Proof BitVec64 (vs fwd)", 9856.01, "9,856", "32/32 Lean proofs", SAGE, False),
-    ("Shadow-Inv v2 (64b pipeline)", 1.0995e11, "1.10e11", "160 sym nodes", OCHRE, True),
-    ("Multi-Pole Scaffold (K=3)", 1.07e14, "1.07e14", "U58 Ribbon MITM", BLUE, True),
-    ("Shadow-Inv v3 (GF(2)+RevAct)", 3.64e15, "3.64e15", "281Tx + 12.92x", MOSS, True),
+ipr_V2_COLLAPSE = [
+    ("asymmetric ipr v2 (vs 2-way)", 524288.0, "524,288", "b_f=16, b_b=4", BLUE, False),
+    ("ipr-proof BitVec64 (vs fwd)", 9856.01, "9,856", "32/32 lean proofs", SAGE, False),
+    ("shadow-inv v2 (64b pipeline)", 1.0995e11, "1.10e11", "160 sym nodes", OCHRE, True),
+    ("Multi-Pole Scaffold (K=3)", 1.07e14, "1.07e14", "U58 Ribbon mitm", BLUE, True),
+    ("shadow-inv v3 (GF(2)+revact)", 3.64e15, "3.64e15", "281Tx + 12.92x", MOSS, True),
 ]
 Z3_SPEEDUPS = [
     ("HD_09 Turn-Off LSB1", 559875.35, "559,875", "14 ns vs 7.62 ms", MOSS, True),
     ("HD_11 Branchless Abs", 187221.25, "187,221", "20 ns vs 3.72 ms", MOSS, True),
     ("HD_02 SplitMix Mul", 130369.40, "130,369", "23 ns vs 3.04 ms", SAGE, True),
-    ("HD_05 LLVM LEA 3*x", 3283.41, "3,283", "3.25 us vs 10.7 ms", BLUE, False),
+    ("HD_05 llvm lea 3*x", 3283.41, "3,283", "3.25 us vs 10.7 ms", BLUE, False),
     ("HD_06 MBA Add Mask", 3098.27, "3,098", "3.31 us vs 10.2 ms", BLUE, False),
     ("HD_12 UNSAT GoE", 1277.49, "1,277", "1.26 us vs 1.61 ms", OCHRE, False),
 ]
@@ -824,14 +824,14 @@ Z3_SPEEDUPS = [
 
 def plate_ipr_v2_shadow():
     p = Plate(
-        "III", "HYPERFACTORED-IPR  %s  NEXT-GEN IPR AND SHADOW-INVERSE" % DOT,
-        "IPR v2, RG-IPR Multi-Scale Collapse & Shadow-Inverse vs Z3",
-        "Asymmetric, multi-pole, renormalization-group, and non-invertible Shadow-Inverse IPR "
-        "collapse deep horizons and beat Z3 4.8.12 by 791.74x.",
-        "Left: log10 search collapse factors across IPR v2, IPR-Proof, and Shadow-Inverse v2/v3. "
-        "Right: native C-API speedup of Shadow-Inverse v3 against Microsoft Z3 4.8.12 on QF_BV.")
+        "III", "hyperfactor-ipr  %s  next-gen ipr and shadow-inverse" % DOT,
+        "ipr v2, rg-ipr Multi-Scale Collapse & shadow-inverse vs Z3",
+        "Asymmetric, multi-pole, renormalization-group, and non-invertible shadow-inverse ipr "
+        "collapse deep horizons and beat z3 4.8.12 by 791.74x.",
+        "Left: log10 search collapse factors across ipr v2, ipr-proof, and shadow-inverse v2/v3. "
+        "Right: native C-API speedup of shadow-inverse v3 against microsoft z3 4.8.12 on qf_bv.")
 
-    # Left Panel: IPR v2 / RG-IPR / Shadow-Inverse collapse factors (log10, 0..16)
+    # Left Panel: ipr v2 / rg-ipr / shadow-inverse collapse factors (log10, 0..16)
     x1, x2 = HALF_L
     p.panel(x1, x2, "Search collapse factors (log10)")
     ax, aw, top, bottom = x1 + 16, 396, 158, 412
@@ -840,7 +840,7 @@ def plate_ipr_v2_shadow():
         p.line(x, top, x, bottom, GRID, 0.7)
         p.text(x, bottom + 17, "10^{%d}" % power, 11.4, MUTED, "middle")
     scale_l = lambda v: math.log10(v) * aw / 16.0
-    for i, (name, val, shown, detail, color, inside) in enumerate(IPR_V2_COLLAPSE):
+    for i, (name, val, shown, detail, color, inside) in enumerate(ipr_V2_COLLAPSE):
         y = 162 + i * 49.5
         if i % 2 == 1:
             p.rect(ax, y - 2, aw, 43, FIELD, "none", opacity=0.55)
@@ -853,15 +853,15 @@ def plate_ipr_v2_shadow():
 
     p.rect(ax, 444, aw, 48, FIELD, MOSS, 1.0, rx=2)
     mid_l = (x1 + x2) / 2
-    p.text(mid_l, 463, "RG-IPR 3-scale pyramid: L = 16,384 steps in 0.278 ms (RTX 3070)",
+    p.text(mid_l, 463, "rg-ipr 3-scale pyramid: L = 16,384 steps in 0.278 ms (rtx 3070)",
            11.3, MOSS, "middle", weight=700)
     p.text(mid_l, 481, "0 drift  |  128/128 bad macros quarantined  |  19.23x causal splice",
            10.9, INK_2, "middle")
 
-    # Right Panel: Shadow-Inverse v3 vs Z3 4.8.12 (log10, 2..6)
+    # Right Panel: shadow-inverse v3 vs z3 4.8.12 (log10, 2..6)
     x1, x2 = HALF_R
-    p.panel(x1, x2, "Shadow-Inverse v3 vs Z3 4.8.12")
-    p.text(x2 - 15, BODY_TOP + 22, "QF_BV speedup, log10", 11.4, MUTED, "end",
+    p.panel(x1, x2, "shadow-inverse v3 vs z3 4.8.12")
+    p.text(x2 - 15, BODY_TOP + 22, "qf_bv speedup, log10", 11.4, MUTED, "end",
            style="italic")
     ax, aw, top, bottom = x1 + 16, 396, 158, 412
     scale_r = log_axis(p, ax, aw, top, bottom, 2, 6)
@@ -878,7 +878,7 @@ def plate_ipr_v2_shadow():
 
     p.rect(ax, 444, aw, 48, FIELD, MOSS, 1.0, rx=2)
     mid_r = (x1 + x2) / 2
-    p.text(mid_r, 463, "Overall (12 suites, 192 solves): 791.74x faster than Z3 4.8.12",
+    p.text(mid_r, 463, "Overall (12 suites, 192 solves): 791.74x faster than z3 4.8.12",
            11.5, MOSS, "middle", weight=700)
     p.text(mid_r, 481, "0.0792 ms vs 62.68 ms  |  192/192 exact agreement (0 errors)",
            10.9, INK_2, "middle")
@@ -887,34 +887,34 @@ def plate_ipr_v2_shadow():
 
 # -------------------------------------------------------------- PLATE VII
 MATH_MILESTONES = [
-    ("Andrews-Curtis (All-n Lean 4.37.1)",
+    ("Andrews-Curtis (All-n lean 4.37.1)",
      "28/28 Table 1 families + D(4) + P6(3)~P6(3)^{%s}; 166,466 MS" % SIGMA, MOSS),
     ("Kanamori-McAloon & Zero-Seed FMM",
      "g(4,5) >= 179 (+5); <3,4,5>_Z=48, <4,4,4>_Z=49 (123.8B flips)", BLUE),
-    ("Quantum QLDPC & Clifford+T Gates",
-     "[[144,12,<=12]] Gross code in 51.2 ms; 48/48 Lean gates", MOSS),
+    ("Quantum qldpc & Clifford+T Gates",
+     "[[144,12,<=12]] Gross code in 51.2 ms; 48/48 lean gates", MOSS),
     ("Conway 99-Graph & Atlas Closures",
-     "21 Lean Conway-99 theorems; 8 new Atlas closures (21/35)", BLUE),
-    ("SoftForge-Opt v1-v4 Compiler & PTX",
-     "-65.9% LLVM-19 cycles; 11.04x FIPS 203/204; 3.79 T/s PTX", OCHRE),
+     "21 lean conway-99 theorems; 8 new Atlas closures (21/35)", BLUE),
+    ("softforge-opt v1-v4 Compiler & ptx",
+     "-65.9% llvm-19 cycles; 11.04x fips 203/204; 3.79 T/s ptx", OCHRE),
 ]
 SBC_NODES = [
-    ("Ryzen 5 5600X (6T AVX2)", 4.05, "4.05 s", "12.9 MiB RSS", MOSS, False),
-    ("Core i7-8559U (x86_64)", 8.72, "8.72 s", "11.8 MiB RSS", SAGE, False),
-    ("RK3588 ARM64 (4x A76)", 9.15, "9.15 s", "12.4 MiB RSS", BLUE, False),
-    ("$35 ARM64 SBC (Node A, 4x A53)", 37.08, "37.08 s", "11.6 MiB RSS", OCHRE, True),
-    ("$35 ARM64 SBC (Nodes B/C)", 40.49, "40.49 s", "10.5-12.8 MiB", OCHRE, True),
+    ("ryzen 5 5600x (6T avx2)", 4.05, "4.05 s", "12.9 MiB RSS", MOSS, False),
+    ("core i7-8559u (x86_64)", 8.72, "8.72 s", "11.8 MiB RSS", SAGE, False),
+    ("rk3588 arm64 (4x A76)", 9.15, "9.15 s", "12.4 MiB RSS", BLUE, False),
+    ("$35 arm64 sbc (Node A, 4x A53)", 37.08, "37.08 s", "11.6 MiB RSS", OCHRE, True),
+    ("$35 arm64 sbc (Nodes B/C)", 40.49, "40.49 s", "10.5-12.8 MiB", OCHRE, True),
 ]
 
 
 def plate_alpha_omega_sbc():
     p = Plate(
-        "VII", "HYPERFACTORED-IPR  %s  MATH FRONTIER AND $35 SBC PROOFS" % DOT,
-        "Alpha-Omega Mathematical Frontier & $35 ARM64 SBC Speed Proofs",
-        "115 companion Lean 4.37.1 math theorems paired with live from-scratch 7-target "
-        "discovery runs in under 41 s on $35 ARM64 boards.",
+        "VII", "hyperfactor-ipr  %s  math frontier and $35 sbc proofs" % DOT,
+        "alpha-omega mathematical frontier & $35 arm64 sbc speed proofs",
+        "115 companion lean 4.37.1 math theorems paired with live from-scratch 7-target "
+        "discovery runs in under 41 s on $35 arm64 boards.",
         "Left: five mathematical and superoptimization frontier milestones. Right: measured "
-        "wall-clock seconds for the 7-target discovery suite across x86_64 and ARM64 nodes.")
+        "wall-clock seconds for the 7-target discovery suite across x86_64 and arm64 nodes.")
 
     # Left Panel: 5 Mathematical Milestone Cards
     x1, x2 = HALF_L
@@ -950,54 +950,54 @@ def plate_alpha_omega_sbc():
 
     p.rect(ax, 444, aw, 48, FIELD, MOSS, 1.0, rx=2)
     mid_r = (x1 + x2) / 2
-    p.text(mid_r, 463, "All 7 targets solved from zero seeds on $35 ARM64 SBCs in < 41 s",
+    p.text(mid_r, 463, "All 7 targets solved from zero seeds on $35 arm64 sbcs in < 41 s",
            11.4, MOSS, "middle", weight=700)
-    p.text(mid_r, 481, "7-way bit-exact parity across x86_64, ARM64 & RTX 3070 (0 FMA)",
+    p.text(mid_r, 481, "7-way bit-exact parity across x86_64, arm64 & rtx 3070 (0 fma)",
            10.9, INK_2, "middle")
     return p
 
 
 # ------------------------------------------------------------- PLATE VIII
 DATALOADER_ROWS = [
-    ("M = 10^{6}", "6.45 ms (1.1 MiB)", "NumPy: 18.6 ms (2.87x)", MOSS),
-    ("M = 10^{8}", "5.79 ms (1.1 MiB)", "Torch: 2,197 ms (379x)", MOSS),
-    ("M = 10^{12}", "6.42 ms (1.1 MiB)", "Torch/NP: LIMIT_ERR / OOM", RUST),
+    ("M = 10^{6}", "6.45 ms (1.1 MiB)", "numpy: 18.6 ms (2.87x)", MOSS),
+    ("M = 10^{8}", "5.79 ms (1.1 MiB)", "torch: 2,197 ms (379x)", MOSS),
+    ("M = 10^{12}", "6.42 ms (1.1 MiB)", "torch/np: limit_err / oom", RUST),
     ("M = 10^{15}", "6.80 ms (1.1 MiB)", "8 PB array (OOM)", RUST),
-    ("1.2%s10^{30} pairs" % TIMES, "7.81B pairs/s VRAM", "Shuffle impossible", BLUE),
+    ("1.2%s10^{30} pairs" % TIMES, "7.81B pairs/s vram", "Shuffle impossible", BLUE),
 ]
 COPROC_ROWS = [
-    ("F1  Sheaf-IPR (15.4 KiB L1d CSR, 256 sh)",
-     "41.84 ns N5 branch (23.9M/s) | 1.005x O(deg) scaling", MOSS),
-    ("F2  N3a Known-Bits + RV32I Abstract VM",
+    ("F1  sheaf-ipr (15.4 KiB L1d CSR, 256 sh)",
+     "41.84 ns n5 branch (23.9M/s) | 1.005x O(deg) scaling", MOSS),
+    ("F2  n3a known-bits + rv32i abstract vm",
      "0.79 ns 2^{64} proof (1.26B/s) | -51.5% MCA | wrap-sound", BLUE),
-    ("F3  EqSat-IPR (L1d Congruence Closure)",
+    ("F3  eqsat-ipr (l1d congruence closure)",
      "1.055 us spec+rollback (948K/s) | 0 heap | memcmp==0", MOSS),
-    ("F4  Audit10K + L1 Incremental Seal",
+    ("F4  audit10k + l1 incremental seal",
      "1,000,000 audits in 45.91 ms ($0) | 343,205x 20 B seal", OCHRE),
-    ("F5  CodeFactory (256 sh, 21,020 LOC)",
-     "122.75 ms (0.74 ms edit) | 0 bugs | 50.49 Gevals/s GPU", BLUE),
+    ("F5  codefactory (256 sh, 21,020 LOC)",
+     "122.75 ms (0.74 ms edit) | 0 bugs | 50.49 Gevals/s gpu", BLUE),
 ]
 
 
 def plate_coprocessor_dataloader():
     p = Plate(
-        "VI", "HYPERFACTORED-IPR  %s  DATALOADER AND SILICON CO-PROCESSOR" % DOT,
-        "SoftWarpDataLoader Scale Wall & Compositional Verification Co-Processor",
+        "VI", "hyperfactor-ipr  %s  dataloader and silicon co-processor" % DOT,
+        "softwarp-dataloader scale wall & compositional verification co-processor",
         "Flat O(1) memory sampling across 10^{15} tokens and 1.2%s10^{30} pairs paired with "
         "sub-millisecond compositional verification and code synthesis." % TIMES,
-        "Left: SoftWarpDataLoader latency and flat RAM against PyTorch/NumPy O(M) limits. "
+        "Left: softwarp-dataloader latency and flat ram against pytorch/numpy O(M) limits. "
         "Right: five-layer compositional verification and silicon co-processor stack.")
 
-    # Left Panel: SoftWarpDataLoader vs O(M) wall
+    # Left Panel: softwarp-dataloader vs O(M) wall
     x1, x2 = HALF_L
-    p.panel(x1, x2, "SoftWarpDataLoader vs PyTorch / NumPy")
+    p.panel(x1, x2, "softwarp-dataloader vs pytorch / numpy")
     for i, (scale_lbl, sw_txt, base_txt, badge_col) in enumerate(DATALOADER_ROWS):
         y = 154 + i * 56
         p.rect(x1 + 14, y, x2 - x1 - 28, 48,
                FIELD if i % 2 == 0 else PANEL, SAND_DEEP, 0.65, rx=2)
         p.rect(x1 + 14, y, 5.0, 48, badge_col)
         p.text(x1 + 27, y + 20, scale_lbl, 11.6, INK, weight=700)
-        p.text(x1 + 150, y + 20, "SoftWarp: " + sw_txt, 11.0, MOSS, weight=700)
+        p.text(x1 + 150, y + 20, "softwarp: " + sw_txt, 11.0, MOSS, weight=700)
         p.text(x1 + 27, y + 39, "Baseline:", 10.6, MUTED)
         p.text(x1 + 88, y + 39, base_txt, 10.8,
                RUST if badge_col == RUST else INK_2,
@@ -1005,14 +1005,14 @@ def plate_coprocessor_dataloader():
 
     p.rect(x1 + 14, 440, x2 - x1 - 28, 52, FIELD, BLUE, 1.0, rx=2)
     mid_l = (x1 + x2) / 2
-    p.text(mid_l, 460, "Zero-RAM elastic resharding: 1 -> 4 -> 8 -> 16 GPUs",
+    p.text(mid_l, 460, "zero-ram elastic resharding: 1 -> 4 -> 8 -> 16 gpus",
            11.5, BLUE, "middle", weight=700)
     p.text(mid_l, 479, "0 duplicates  |  0 drops  |  O(1) deterministic checkpoint jump",
            10.9, INK_2, "middle")
 
     # Right Panel: Compositional Verification Co-Processor Stack
     x1, x2 = HALF_R
-    p.panel(x1, x2, "Compositional verification & co-processor stack")
+    p.panel(x1, x2, "compositional verification & co-processor stack")
     for i, (title, desc, stripe) in enumerate(COPROC_ROWS):
         y = 154 + i * 56
         p.rect(x1 + 14, y, x2 - x1 - 28, 48,
@@ -1025,7 +1025,7 @@ def plate_coprocessor_dataloader():
     mid_r = (x1 + x2) / 2
     p.text(mid_r, 460, "10-way cross-arch parity: 0xafed657aecc5aa31",
            11.5, MOSS, "middle", weight=700)
-    p.text(mid_r, 479, "24 Lean 4.37.1 modules (339 decls)  |  0 sorry  |  0 axioms",
+    p.text(mid_r, 479, "24 lean 4.37.1 modules (339 decls)  |  0 sorry  |  0 axioms",
            10.9, INK_2, "middle")
     return p
 
